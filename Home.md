@@ -1,1 +1,5 @@
 Welcome to the SocialSDK wiki!
+
+**OPENNTF**
+
+This project is an OpenNTF project, and subject to OpenNTF Terms or Use and IP Policies.  Further information, including [How to Contribute](http://openntf.org/Internal/home.nsf/dx/Get_Involved), [Individual](http://openntf.org/Internal/home.nsf/dx/ICLA/$file/OpenNTF%20ICLA.pdf) and [Corporate](http://openntf.org/Internal/home.nsf/dx/CCLA/$file/OpenNTF%20Corporate%20CLA.pdf) Contribution License Agreements, and [Intellectual Property Policy](http://openntf.org/Internal/home.nsf/dx/IPPolicy) can be found at the [OpenNTF](http://www.openntf.org/) site.
