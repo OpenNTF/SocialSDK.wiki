@@ -1,4 +1,4 @@
 The Social Business Toolkit SDK is a set of libraries and code samples that you use for connecting to the IBM Social Platform. It covers many products like IBM Connections, IBM Notes/Domino, IBM Sametime. It includes support for many authentication mechanisms, as well as comprehensive wrappers for the REST APIs. The SDK can be run on Java-based application servers such WebSphere Application Server, WebSphere Portal, IBM Domino, and Apache Tomcat.
 
-A built version is distributed on OpenNTF at [http://ibmsbt.openntf.org](http://ibmsbt.openntf.org)
-Source code is available at [https://github.com/OpenNTF/SocialSDK](https://github.com/OpenNTF/SocialSDK)
+A built version is distributed on OpenNTF at [http://ibmsbt.openntf.org](http://ibmsbt.openntf.org) <br/>
+Source code is available at [https://github.com/OpenNTF/SocialSDK](https://github.com/OpenNTF/SocialSDK) <br/>
