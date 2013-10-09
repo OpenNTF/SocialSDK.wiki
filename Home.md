@@ -1,4 +1,4 @@
-Welcome to the SocialSDK wiki!
+Welcome to the IBM Social Business Toolkit SDK wiki!
 
 **OPENNTF**
 
