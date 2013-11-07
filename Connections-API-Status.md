@@ -1,21 +1,162 @@
-## Connections API
+
 ***
+
 ### Common
-* JavaScript ()
-* Java ()
+
+JavaScript ()
+* 
+
+Java (Rajmeet)
+* FollowService completed
+
 ***
+
 ### Activities
+
+JavaScript (Rajmeet)
+* 
+
+Java (Vimal)
+* 
+
+***
+
 ### Activity Streams
+
+JavaScript (Rajmeet)
+* 
+
+Java (Manish)
+* 
+
+***
+
 ### Blogs
+
+JavaScript (Rajmeet)
+* 
+
+Java (Swati)
+* 
+
+***
+
 ### Bookmarks
+
+JavaScript (Rajmeet)
+* 
+
+Java (Mark)
+* In progress
+
+***
+
 ### Communities
+
+JavaScript (Mark)
+* Need to add Bookmark and Event operations
+
+Java (Swati)
+* 
+
+***
 ### Files
+
+JavaScript ()
+* 
+
+Java ()
+* 
+
+***
+
 ### Files CMIS
+
+JavaScript ()
+* 
+
+Java ()
+* 
+
+***
+
 ### Forums
+
+JavaScript (Mark)
+* Complete
+
+Java (Manish)
+* 
+
+***
+
 ### Ideation Blogs
+
+JavaScript ()
+* 
+
+Java ()
+* 
+
+***
+
 ### Profiles
+
+JavaScript (Projjwal)
+* 
+
+Java (Swati)
+* 
+
+***
+
 ### Profiles Administration
+
+JavaScript (Projjwal)
+* 
+
+Java (Swati)
+* 
+
+***
+
 ### Search
+
+JavaScript (Mark)
+* Complete
+
+Java (Manish)
+* Complete
+
+***
+
 ### News Repository
+
+JavaScript ()
+* 
+
+Java ()
+* 
+
+***
+
 ### Wikis
+
+JavaScript (Mark)
+* In progress
+
+Java (Mario)
+* In progress
+
+***
 ### Profiles (SmartCloud)
+
+JavaScript (Vimal)
+* 
+
+Java (Vimal)
+* 
+
+***
+
+
