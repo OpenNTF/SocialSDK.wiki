@@ -12,7 +12,7 @@ Java (Rajmeet)
 
 ### Activities
 
-JavaScript (Rajmeet)
+JavaScript (Vineet)
 * 
 
 Java (Vimal)
