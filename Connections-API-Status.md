@@ -2,11 +2,11 @@
 
 ### Common
 
-JavaScript ()
-* 
-
-Java (Rajmeet)
+JavaScript (Rajmeet)
 * FollowService completed
+
+Java ()
+* FollowService not created yet
 
 ***
 
@@ -33,7 +33,7 @@ Java (Manish)
 ### Blogs
 
 JavaScript (Rajmeet)
-* 
+* Complete
 
 Java (Swati)
 * 
