@@ -23,7 +23,7 @@ Java (Vimal)
 ### Activity Streams
 
 JavaScript (Rajmeet)
-* 
+* Not Applicable(Connection APIs returns JSON)
 
 Java (Manish)
 * 
@@ -43,7 +43,7 @@ Java (Swati)
 ### Bookmarks
 
 JavaScript (Rajmeet)
-* 
+* Complete
 
 Java (Mark)
 * In progress
