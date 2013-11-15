@@ -1,6 +1,6 @@
 ***
 
-### Common
+#### Common
 
 JavaScript (Rajmeet)
 * FollowService completed
@@ -10,17 +10,17 @@ Java ()
 
 ***
 
-### Activities
+#### Activities
 
 JavaScript (Vineet)
 * 
 
 Java (Vimal)
-In Progress
+* In Progress
 
 ***
 
-### Activity Streams
+#### Activity Streams
 
 JavaScript (Rajmeet)
 * Not Applicable(Connection APIs returns JSON)
@@ -30,7 +30,7 @@ Java (Manish)
 
 ***
 
-### Blogs
+#### Blogs
 
 JavaScript (Rajmeet)
 * Complete
@@ -40,7 +40,7 @@ Java (Swati)
 
 ***
 
-### Bookmarks
+#### Bookmarks
 
 JavaScript (Rajmeet)
 * Complete
@@ -50,7 +50,7 @@ Java (Mark)
 
 ***
 
-### Communities
+#### Communities
 
 JavaScript (Mark)
 * Need to add Bookmark and Event operations
@@ -59,7 +59,7 @@ Java (Swati)
 * 
 
 ***
-### Files
+#### Files
 
 JavaScript (Vineet)
 * 
@@ -69,7 +69,7 @@ Java (Vimal)
 
 ***
 
-### Files CMIS
+#### Files CMIS
 
 JavaScript ()
 * 
@@ -79,7 +79,7 @@ Java ()
 
 ***
 
-### Forums
+#### Forums
 
 JavaScript (Mark)
 * Complete
@@ -89,7 +89,7 @@ Java (Manish)
 
 ***
 
-### Ideation Blogs
+#### Ideation Blogs
 
 JavaScript ()
 * 
@@ -99,7 +99,7 @@ Java ()
 
 ***
 
-### Profiles
+#### Profiles
 
 JavaScript (Projjwal)
 * 
@@ -109,7 +109,7 @@ Java (Swati)
 
 ***
 
-### Profiles Administration
+#### Profiles Administration
 
 JavaScript (Projjwal)
 * 
@@ -119,7 +119,7 @@ Java (Swati)
 
 ***
 
-### Search
+#### Search
 
 JavaScript (Mark)
 * Complete
@@ -129,7 +129,7 @@ Java (Manish)
 
 ***
 
-### News Repository
+#### News Repository
 
 JavaScript ()
 * 
@@ -139,7 +139,7 @@ Java ()
 
 ***
 
-### Wikis
+#### Wikis
 
 JavaScript (Mark)
 * In progress
@@ -148,7 +148,7 @@ Java (Mario)
 * In progress
 
 ***
-### Profiles (SmartCloud)
+#### Profiles (SmartCloud)
 
 JavaScript (Vimal)
 *SmartCloud Profiles deals with JSON response. Atom entity changes not required. 
