@@ -16,7 +16,7 @@ JavaScript (Vineet)
 * 
 
 Java (Vimal)
-* 
+In Progress
 
 ***
 
@@ -151,10 +151,10 @@ Java (Mario)
 ### Profiles (SmartCloud)
 
 JavaScript (Vimal)
-* 
+*SmartCloud Profiles deals with JSON response. Atom entity changes not required. 
 
 Java (Vimal)
-* 
+*SmartCloud Profiles deals with JSON response. Atom entity changes not required.  
 
 ***
 
