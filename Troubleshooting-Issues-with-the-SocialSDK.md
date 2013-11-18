@@ -41,5 +41,6 @@ about connections configuration: http://publib.boulder.ibm.com/infocenter/ltscnn
 1. Open a developer tool like Firebug or the chrome developer console
 2. Open a page to your connections/smartcloud server and authenticate
 3. Check the LTPA tokens and note down values and domain.
-4. Open your application and check at any request made from the SDK that the LTPA cookie is sent by the browser. The browser will forward the token only if the application reside in a valid domain - the same or a subdomain of the cookie domain noted in 3
-5. Check in the server log the presence of the LTPA token in the request's header made to connection/smartcloud. 
+4. Assure that the SDK requests are made toward a domain matching the domain of the LTPA token according to the cookie matching rules (this usually means having the app deployed in a subdomain, see http://stackoverflow.com/questions/1062963/how-do-browser-cookie-domains-work ).
+5. Open your application and check at any request made from the SDK that the LTPA cookie is sent by the browser. The browser will forward the token only if the application reside in a valid domain - the same or a subdomain of the cookie domain noted in 3
+6. Check in the server log the presence of the LTPA token in the request's header made to connection/smartcloud. 
