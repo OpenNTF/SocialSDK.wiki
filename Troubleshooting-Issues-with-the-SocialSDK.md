@@ -14,15 +14,32 @@ These are the properties to be set on the server environment to enable logs:
 If launched from the script files, add the property to the environment variable CATALINA_OPTS as system property ( -Dname=value)
 If launched as window service, add them to the java tab of the configuration application.
 ## configure WebSphere
-Follow the steps here: http://tomcat.apache.org/tomcat-5.5-doc/config/context.html#Environment_Entries
+Follow the steps here: https://www.ibm.com/developerworks/community/forums/html/topic?id=77777777-0000-0000-0000-000013862919
 
 # Fixing basic auth problems
 1. check that the requests log on the server include the authorization header
 2. check the authorization header content (it's base64 encoded) and ensure the credential are as put by the user
-3. check that the login page is generated correctly: parameter endpoint must match the service endpoint as configured in the managed beans
+3. check that the login page is generated correctly: parameter endpoint must match the service endpoint as configured in the managed beans on the login URL:
 
+## Check the endpoint in use from the JavaScript API
 
-
+1. Open a developer tool like Firebug or the chrome developer console
+2. Navigate trough the application until you meet basic auth login page: sbt/js/sdk/sbt/authenticator/templates/login.html
+3. Check the login page actionURL parameter: <yourapp>/service/basicAuth/smartcloudBasic/JSApp - The URL part after /basicAuth/ represent your endpoint, ensure it is the one configured for the application
+4. Check the endpoint in use by the service, at any request made from the SDK: <yourapp>sbt.sample.web/service/proxy/smartcloudBasic/<api request> - The URL part after /proxy/ represent the endpoint in use
 
 # Fixing SSO auth
 
+## Check the setup of LTPA
+1. Open the connections/smartcloud homepage and authenticate.
+2. Remove all cookies with the exception of the LTPA cookies
+3. Reload the homepage. If you are still authenticated, the LTPA configuration is correct. Otherwise look here for more information about setting up and configuring SSO:
+about key management: http://pic.dhe.ibm.com/infocenter/wasinfo/v7r0/index.jsp?topic=%2Fcom.ibm.websphere.soafep.multiplatform.doc%2Finfo%2Fae%2Fae%2Ftsec_ltpa_and_keys_step1.html
+about connections configuration: http://publib.boulder.ibm.com/infocenter/ltscnnct/v2r0/index.jsp?topic=/com.ibm.connections.25.help/c_sec_config_sso.html
+
+## Check the cookie forwarding for the JavaScript API
+1. Open a developer tool like Firebug or the chrome developer console
+2. Open a page to your connections/smartcloud server and authenticate
+3. Check the LTPA tokens and note down values and domain.
+4. Open your application and check at any request made from the SDK that the LTPA cookie is sent by the browser. The browser will forward the token only if the application reside in a valid domain - the same or a subdomain of the cookie domain noted in 3
+5. Check in the server log the presence of the LTPA token in the request's header made to connection/smartcloud. 
