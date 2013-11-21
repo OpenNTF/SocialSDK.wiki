@@ -3,7 +3,7 @@ Eclipse 3.8+ is required as well.
 
 
 # Creating the target platform in p2 format
-The p2 platform creation is performed by the Eclipse FeaturesAndBundlesPublisher task, launched for all of the Domino component folders.
+The p2 platform creation is performed by the Eclipse FeaturesAndBundlesPublisher task, launched for all of the Notes component folders.
 
 > eclipse -application org.eclipse.equinox.p2.publisher.FeaturesAndBundlesPublisher -metadataRepository [repository] -artifactRepository [repository] -publishArtifacts -compress -append -bundles "[notes]\osgi\rcp\eclipse\plugins"   -features  "[notes]\osgi\rcp\eclipse\features"
 
