@@ -5,6 +5,8 @@ Eclipse 3.8+ is required as well.
 ## Creating the target platform in p2 format
 The p2 platform creation is performed by the Eclipse FeaturesAndBundlesPublisher task, launched for all of the Notes component folders.
 
+These two commands will put all plugins needed in the target folder. The append flag will merge the content from the rcp and shared folders.
+
 > eclipse -application org.eclipse.equinox.p2.publisher.FeaturesAndBundlesPublisher -metadataRepository [repository] -artifactRepository [repository] -publishArtifacts -compress -append -bundles "[notes]\framework\rcp\eclipse\plugins"   -features  "[notes]\framework\rcp\eclipse\features"
 
 > eclipse -application org.eclipse.equinox.p2.publisher.FeaturesAndBundlesPublisher -metadataRepository [repository] -artifactRepository [repository] -publishArtifacts -compress -append -bundles "[notes]\framework\shared\eclipse\plugins"   -features  "[notes]\framework\shared\eclipse\features"
