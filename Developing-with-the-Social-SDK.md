@@ -29,6 +29,12 @@ you will need:
 * Eclipse based IDE (3.8+ or RAD)
 * m2eclipse http://eclipse.org/m2e/download/
 * egit http://www.eclipse.org/egit/download/
+* tycho connectors
+
+It is better to download the m2e tycho connectors beforehand, to avoid problem with the lifecycle mappings afterward. To do so, you have two options:
+1. if you have installed the eclipse marketplace, you can find the tycho connectors there.
+2. if you don't have the eclipse marketplace, you can use install new software feature with this update site: http://central.maven.org/maven2/.m2e/connectors/m2eclipse-tycho/0.6.0/N/0.6.0.201207302152/
+3. ass an alternative you can also load the projects and then run a 'quick fix' right clicking on the 'missing tycho lifecycle mapping' error message.
 
 Create your own fork on GitHub
 
@@ -38,10 +44,6 @@ Import the projects as maven projects
 Refer to the egit manual for a step by step guide: http://wiki.eclipse.org/EGit/User_Guide#Starting_from_existing_Git_Repositories
 
 ## Known iussues
-
-### Missing Lifecycle Mapping
-
-Eclipse may not automatically resolve the m2e lifecycles. Usually right clicking on the error and applying the quick fix is enough to resolve the problem
 
 ### Missing build path folders
 If you get an error about the missing .apt_generated folder go to the offending project and generate the folder.
