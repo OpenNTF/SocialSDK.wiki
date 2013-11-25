@@ -36,3 +36,12 @@ Clone the repository on your local machine
 Import the projects as maven projects
 
 Refer to the egit manual for a step by step guide: http://wiki.eclipse.org/EGit/User_Guide#Starting_from_existing_Git_Repositories
+
+## Known iussues
+
+### Missing Lifecycle Mapping
+
+Eclipse may not automatically resolve the m2e lifecycles. Usually right clicking on the error and applying the quick fix is enough to resolve the problem
+
+### Missing build path folders
+If you get an error about the missing .apt_generated folder go to the offending project and generate the folder.
