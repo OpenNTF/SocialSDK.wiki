@@ -1,6 +1,18 @@
 For this process, a valid, licensed installation of Notes 9+ Social Edition is required.
 Eclipse 3.8+ is required as well.
 
+## Read here first
+The platform generation is required only for the command line build.
+
+If you work within an Eclipse environment, you can use the notes.platorm platform definition from within the com.ibm.sbt project root folder.
+
+You will need to configure the notes_install_path variable to point to your local notes installation.
+
+Look here for how to [configure variables in Eclipse based IDE](http://help.eclipse.org/juno/index.jsp?topic=%2Forg.eclipse.jdt.doc.user%2Freference%2Fpreferences%2Frun-debug%2Fref-string_substitution.htm)
+
+If you have access to domino you can use that as well, using the domino.platform target definition.
+
+
 
 ## Creating the target platform in p2 format
 The p2 platform creation is performed by the Eclipse FeaturesAndBundlesPublisher task, launched for all of the Notes component folders.
