@@ -34,7 +34,7 @@ you will need:
 It is better to download the m2e tycho connectors beforehand, to avoid problem with the lifecycle mappings afterward. To do so, you have two options:
 1. if you have installed the eclipse marketplace, you can find the tycho connectors there.
 2. if you don't have the eclipse marketplace, you can use install new software feature with this update site: http://central.maven.org/maven2/.m2e/connectors/m2eclipse-tycho/0.6.0/N/0.6.0.201207302152/
-3. ass an alternative you can also load the projects and then run a 'quick fix' right clicking on the 'missing tycho lifecycle mapping' error message.
+3. as an alternative you can also load the projects and then run a 'quick fix' right clicking on the 'missing tycho lifecycle mapping' error message.
 
 Create your own fork on GitHub
 
