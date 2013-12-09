@@ -1,4 +1,4 @@
-For this process, a valid, licensed installation of Notes 9+ Social Edition is required.
+For this process, a valid, licensed installation of Notes 9+ Social Edition with the OpenSocial Component installed is required.  The OpenSocial Component can be selected on the Custom Setup page of the Notes installer.
 Eclipse 3.8+ is required as well.
 
 ## Read here first
