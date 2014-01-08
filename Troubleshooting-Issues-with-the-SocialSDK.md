@@ -14,7 +14,7 @@ These are the properties to be set on the server environment to enable logs:
 If launched from the script files, add the property to the environment variable CATALINA_OPTS as system property ( -Dname=value)
 If launched as window service, add them to the java tab of the configuration application.
 ## configure WebSphere
-Follow the steps here: https://www.ibm.com/developerworks/community/forums/html/topic?id=77777777-0000-0000-0000-000013862919
+Follow the steps here: http://www-01.ibm.com/support/docview.wss?uid=swg21417365
 
 # Fixing basic auth problems
 1. check that the requests log on the server include the authorization header
