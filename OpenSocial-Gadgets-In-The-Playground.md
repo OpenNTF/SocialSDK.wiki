@@ -1,0 +1,5 @@
+# About
+The IBM Social Business Toolkit Playground now contains a page for experimenting with OpenSocial gadgets.  OpenSocial gadgets can be used to integrate apps into IBM Notes Social Edition 9.x, IBM iNotes Social Edition 9.x, and IBM Connections 4.x.  One of the more common use cases is for embedded experiences in emails and activity entries.  Regardless of your use case for building an OpenSocial gadget the OpenSocial gadget section of the Playground can be used as a place to learn and experiment with OpenSocial gadgets.  It also gives you a place to start building and testing your own gadgets before trying them out in IBM's Social Business Platform.
+
+# Importing OpenSocial Gadgets
+If you have a fresh version of the IBM Social Business Toolkit Playground and there are no gadgets in the OpenSocial section you can import sample gadgets into the Playground.
