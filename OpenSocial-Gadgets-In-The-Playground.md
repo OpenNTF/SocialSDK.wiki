@@ -41,8 +41,8 @@ To configure OAuth keys and secrets for the different endpoints in a given envir
 
 When registering for OAuth 1.0a or 2.0 keys with various providers you may be asked to provide an OAuth callback URL.  The OAuth callback URLs used for the Playground are listed below.
 
-* OAuth 1.0a Callback: http://<Domino server host name>/sdkos/gadgets/oauthcallback
-* OAuth 2.0 Callback: http://<Domino server host name>/sdkos/gadgets/oauth2callback
+* OAuth 1.0a Callback: http://&lt;Domino server host name&gt;/sdkos/gadgets/oauthcallback
+* OAuth 2.0 Callback: http://&lt;Domino server host name&gt;/sdkos/gadgets/oauth2callback
 
 ## IBM Connections
 In the IBM Connections tab of the environment you will notice there are 3 fields specific to gadgets.
