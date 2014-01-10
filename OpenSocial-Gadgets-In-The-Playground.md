@@ -30,7 +30,7 @@ You should not have both gadget import sources in the view.  For each source cli
 
 # Using OAuth In Gadgets In The Playground
 
-The OpenSocial container in the Playground will take advantage of the OAuth information for the different endpoints configured in your current environment.  This means as you switch environments within the OpenSocial section of the Playground the gadgets will use the OAuth information setup for your environment.  This is useful for testing against different development and production environments or even testing against different versions of products.  However for OAuth 2.0 you will need to create additional keys and secrets in Connections for the gadgets to use.  The gadgets cannot use the keys and secrets you may have already configured for the other parts of the Playground due to a different OAuth 2.0 callback URL.
+The OpenSocial container in the Playground will take advantage of the OAuth information for the different endpoints configured in your current environment.  This means as you switch environments within the OpenSocial section of the Playground the gadgets will use the OAuth information setup for whatever environment you have select.  This is useful for testing against different development and production environments or even testing against different versions of products.  However for OAuth 2.0 you will need to create additional keys and secrets in Connections for the gadgets to use.  The gadgets cannot use the keys and secrets you may have already configured for the other parts of the Playground due to a different OAuth 2.0 callback URL.
 
 To configure OAuth keys and secrets for the different endpoints in a given environment 
 
@@ -38,6 +38,11 @@ To configure OAuth keys and secrets for the different endpoints in a given envir
 2. Click the Manage link at the top of the page.
 3. Click Runtime Environments in the outline on the left.
 4. Select the environment you want to configure.
+
+When registering for OAuth 1.0a or 2.0 keys with various providers you may be asked to provide an OAuth callback URL.  The OAuth callback URLs used for the Playground are listed below.
+
+* OAuth 1.0a Callback: http://<Domino server host name>/sdkos/gadgets/oauthcallback
+* OAuth 2.0 Callback: http://<Domino server host name>/sdkos/gadgets/oauth2callback
 
 ## IBM Connections
 In the IBM Connections tab of the environment you will notice there are 3 fields specific to gadgets.
