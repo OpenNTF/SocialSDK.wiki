@@ -7,7 +7,7 @@ If you have a fresh version of the IBM Social Business Toolkit Playground and th
 1. The OpenSocial Explorer project.
 2. The SDK sample app.
 
-To import the gadgets 
+To import the gadgets follow the below steps.
 
 1. Log into the Playground with an ID that has manager access.
 2. On the left hand side click the Import OpenSocial Gadgets link.
