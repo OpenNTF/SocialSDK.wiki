@@ -27,3 +27,39 @@ To import the gadgets follow the below steps.
 16. Click Save to save the import source.
 
 You should not have both gadget import sources in the view.  For each source click the Import from Source link to begin the import process.  While the import is in progress you will see a status message at the top of the page telling you which gadgets are being imported and then a success message once the import completes.  Now if you go back to the OpenSocial gadgets section of the Playground you should see several gadgets in the tree on the left hand side.
+
+# Using OAuth In Gadgets In The Playground
+
+The OpenSocial container in the Playground will take advantage of the OAuth information for the different endpoints configured in your current environment.  This means as you switch environments within the OpenSocial section of the Playground the gadgets will use the OAuth information setup for your environment.  This is useful for testing against different development and production environments or even testing against different versions of products.  However for OAuth 2.0 you will need to create additional keys and secrets in Connections for the gadgets to use.  The gadgets cannot use the keys and secrets you may have already configured for the other parts of the Playground due to a different OAuth 2.0 callback URL.
+
+To configure OAuth keys and secrets for the different endpoints in a given environment 
+
+1. Login with a user ID that has manager access to the Playground.
+2. Click the Manage link at the top of the page.
+3. Click Runtime Environments in the outline on the left.
+4. Select the environment you want to configure.
+
+## IBM Connections
+In the IBM Connections tab of the environment you will notice there are 3 fields specific to gadgets.
+1. OpenSocial Gadget OAuth2 Service Name
+2. OpenSocial Gadget OAuth2 - Consumer Key
+3. OpenSocial Gadget OAuth2 - Consumer Secret
+
+If you do not change the OAuth service name of the gadgets you import into the Playground you do not need to fill our the OpenSocial Gadget OAuth2 Service Name field.  However if you do change the service name in the sample gadgets than you will need to specify that service name in this field.  Enter the consumer key and secret you generated to use for gadgets in the other two fields.  Again, this cannot be the same consumer key and secret you use for the other samples in the Playground.
+
+## IBM SmartCloud
+Gadgets using the IBM SmartCloud APIs can only use OAuth 1.0a due to limitations with the SmartCloud OAuth 2.0 provider.  You will notice there are not separate OAuth 1.0a consumer key and secret fields for gadgets.  This is because with OAuth 1.0a we are able to reuse the same OAuth 1.0a key and secret you use for the other samples in the Playground.  The only field that is specific to gadgets in this section is the OAuth Service Name For OpenSocial Gadgets.  Just like in the Connections section, if you do not change the OAuth service name in the sample gadgets than you can leave this field blank.  However if you do change it than specify the new service name in this field.
+
+## DropBox
+Gadgets using the DropBox APIs use OAuth 1.0a.  You will notice there are not separate OAuth 1.0a consumer key and secret fields for gadgets.  This is because with OAuth 1.0a we are able to reuse the same OAuth 1.0a key and secret you use for the other samples in the Playground.  The only field that is specific to gadgets in this section is the OpenSocial Gadgets OAuth 1.0a Service Name.  You may leave this field blank unless you change the service name used by the DropBox gadgets.
+
+To create OAuth 1.0a keys and secrets see the [DropBox Developer Page](https://www.dropbox.com/developers).
+
+## Google
+Gadgets using Google APIs use OAuth 2.0.  There are 3 fields in the Google section that are specific to gadgets.
+
+1. OpenSocial Gadgets OAuth2 Service Name
+2. Consumer Key For OpenSocial Gadgets
+3. Consumer Secret For OpenSocial Gadgets
+
+You may leave the service name field blank if you do not change the service name used the sample gadgets using the Google APIs.  Enter your Google key and secret you generated after registering the app in the Google Developer Console.  For more information on how to get an OAuth 2.0 key and secret from Google see their [developer documentation](https://developers.google.com/console/help/#generatingoauth2).  In addition you must also enable the app to use the [contacts APIs](https://developers.google.com/console/help/#activatingapis).
