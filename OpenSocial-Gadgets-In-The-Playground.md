@@ -41,6 +41,7 @@ To configure OAuth keys and secrets for the different endpoints in a given envir
 
 ## IBM Connections
 In the IBM Connections tab of the environment you will notice there are 3 fields specific to gadgets.
+
 1. OpenSocial Gadget OAuth2 Service Name
 2. OpenSocial Gadget OAuth2 - Consumer Key
 3. OpenSocial Gadget OAuth2 - Consumer Secret
