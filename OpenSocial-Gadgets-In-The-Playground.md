@@ -12,6 +12,18 @@ The OpenSocial section of the Playground allows you to test a vast majority of f
 * Open Views - You can test any [open views](http://opensocial.github.io/spec/2.5/Core-Gadget.xml#gadgets.views) API calls your gadget makes from within the Playground.
 * Gadget Preferences - If you gadget uses [preferences](http://opensocial.github.io/spec/2.5/Core-Gadget.xml#UserPref) you can edit and manipulate them from within the Playground.
 
+## Embedded Experiences Gadgets
+The key to embedded experience gadgets is the embedded experiences data model.  Since in the Playground we don't have an email or activity entry containing the data model we have provided an editor allowing you to manipulate the data model.  In the case of the Playground the only thing you need to manipulate is the context property from the data model (obviously the Playground already knows the gadget URL).  To edit the data model select the JSON Payload tab in the editors.  Then create a JSON object with a context property.  For example
+
+`
+{
+  "context" : {
+
+  }
+
+}
+`
+
 # Installation
 Before you install the Playground on Domino 9.x you must have the Domino OpenSocial Component installed on your Domino server.  For more information on how to install the OpenSocial Component on your Domino server see this [technote](http://www-01.ibm.com/support/docview.wss?uid=swg21627468).  After the OpenSocial Component is installed you can then [install the Playground](http://www-10.lotus.com/ldd/appdevwiki.nsf/xpDocViewer.xsp?lookupName=IBM+Social+Business+Toolkit+SDK+documentation#action=openDocument&res_title=Installing_the_SDK_Playground_SDK1.0&content=pdcontent&sa=true) as you normally would after downloading the SDK from [OpenNTF](http://www.openntf.org/main.nsf/project.xsp?r=project/Social%20Business%20Toolkit%20SDK).
 
