@@ -1,6 +1,12 @@
 # About
 The IBM Social Business Toolkit Playground now contains a page for experimenting with OpenSocial gadgets.  OpenSocial gadgets can be used to integrate apps into IBM Notes Social Edition 9.x, IBM iNotes Social Edition 9.x, and IBM Connections 4.x.  One of the more common use cases is for embedded experiences in emails and activity entries.  Regardless of your use case for building an OpenSocial gadget the OpenSocial gadget section of the Playground can be used as a place to learn and experiment with OpenSocial gadgets.  It also gives you a place to start building and testing your own gadgets before trying them out in IBM's Social Business Platform.
 
+# Supported OpenSocial Features
+The OpenSocial section of the Playground allows you to test a vast majority of features that developers may want to take advantage of while building gadgets for Notes, iNotes, or Connections.
+
+# Installation
+Before you install the Playground on Domino 9.x you must have the Domino OpenSocial Component installed on your Domino server.  For more information on how to install the OpenSocial Component on your Domino server see this [technote](http://www-01.ibm.com/support/docview.wss?uid=swg21627468).  After the OpenSocial Component is installed you can then [install the Playground](http://www-10.lotus.com/ldd/appdevwiki.nsf/xpDocViewer.xsp?lookupName=IBM+Social+Business+Toolkit+SDK+documentation#action=openDocument&res_title=Installing_the_SDK_Playground_SDK1.0&content=pdcontent&sa=true) as you normally would after downloading the SDK from [OpenNTF](http://www.openntf.org/main.nsf/project.xsp?r=project/Social%20Business%20Toolkit%20SDK).
+
 # Importing OpenSocial Gadgets
 If you have a fresh version of the IBM Social Business Toolkit Playground and there are no gadgets in the OpenSocial section, you can import sample gadgets into the Playground.  There are two locations to import gadgets from.
 
