@@ -4,7 +4,7 @@ The IBM Social Business Toolkit Playground now contains a page for experimenting
 # Supported OpenSocial Features
 The OpenSocial section of the Playground allows you to test a vast majority of features that developers may want to take advantage of while building gadgets for Notes, iNotes, or Connections.  Below is a list of supported OpenSocial features you can use within the Playground.
 
-* gadgets.io.makeRequest - You may use [gadgets.io.makeRequest](http://opensocial.github.io/spec/2.5/Core-Gadget.xml#gadgets.io.makeRequest] to make API calls.
+* gadgets.io.makeRequest - You may use [gadgets.io.makeRequest](http://opensocial.github.io/spec/2.5/Core-Gadget.xml#gadgets.io.makeRequest) to make API calls.
 * Embedded Experiences - You can test and develop [embedded experience](http://opensocial.github.io/spec/2.5/Core-Gadget.xml#Embedded-Experiences) gadgets from within the Playground.
 * OAuth 1.0a and 2.0 - You can use OAuth [1.0a](http://opensocial.github.io/spec/2.5/Core-Gadget.xml#OAuthElement) or [2.0](http://opensocial.github.io/spec/2.5/Core-Gadget.xml#OAuth2Element) to make API requests
 * Actions - You can test any [action](http://opensocial.github.io/spec/2.5/Core-Gadget.xml#gadgets.actions) contributions you gadget makes within the Playground.
