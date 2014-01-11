@@ -19,6 +19,7 @@ The key to embedded experience gadgets is the embedded experiences data model.  
 ```json
 {
   "context" : {
+    "foo" : "bar"
   }
 }
 ```
