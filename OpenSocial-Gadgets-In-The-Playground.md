@@ -2,7 +2,15 @@
 The IBM Social Business Toolkit Playground now contains a page for experimenting with OpenSocial gadgets.  OpenSocial gadgets can be used to integrate apps into IBM Notes Social Edition 9.x, IBM iNotes Social Edition 9.x, and IBM Connections 4.x.  One of the more common use cases is for embedded experiences in emails and activity entries.  Regardless of your use case for building an OpenSocial gadget the OpenSocial gadget section of the Playground can be used as a place to learn and experiment with OpenSocial gadgets.  It also gives you a place to start building and testing your own gadgets before trying them out in IBM's Social Business Platform.
 
 # Supported OpenSocial Features
-The OpenSocial section of the Playground allows you to test a vast majority of features that developers may want to take advantage of while building gadgets for Notes, iNotes, or Connections.
+The OpenSocial section of the Playground allows you to test a vast majority of features that developers may want to take advantage of while building gadgets for Notes, iNotes, or Connections.  Below is a list of supported OpenSocial features you can use within the Playground.
+
+* gadgets.io.makeRequest - You may use [gadgets.io.makeRequest](http://opensocial.github.io/spec/2.5/Core-Gadget.xml#gadgets.io.makeRequest] to make API calls.
+* Embedded Experiences - You can test and develop [embedded experience](http://opensocial.github.io/spec/2.5/Core-Gadget.xml#Embedded-Experiences) gadgets from within the Playground.
+* OAuth 1.0a and 2.0 - You can use OAuth [1.0a](http://opensocial.github.io/spec/2.5/Core-Gadget.xml#OAuthElement) or [2.0](http://opensocial.github.io/spec/2.5/Core-Gadget.xml#OAuth2Element) to make API requests
+* Actions - You can test any [action](http://opensocial.github.io/spec/2.5/Core-Gadget.xml#gadgets.actions contributions you gadget makes within the Playground.
+* Selection - You can test any [selection](http://opensocial.github.io/spec/2.5/Core-Gadget.xml#gadgets.selection) listeners your gadget adds from within the Playground.
+* Open Views - You can test any [open views](http://opensocial.github.io/spec/2.5/Core-Gadget.xml#gadgets.views) API calls your gadget makes from within the Playground.
+* Gadget Preferences - If you gadget uses [preferences](http://opensocial.github.io/spec/2.5/Core-Gadget.xml#UserPref) you can edit and manipulate them from within the Playground.
 
 # Installation
 Before you install the Playground on Domino 9.x you must have the Domino OpenSocial Component installed on your Domino server.  For more information on how to install the OpenSocial Component on your Domino server see this [technote](http://www-01.ibm.com/support/docview.wss?uid=swg21627468).  After the OpenSocial Component is installed you can then [install the Playground](http://www-10.lotus.com/ldd/appdevwiki.nsf/xpDocViewer.xsp?lookupName=IBM+Social+Business+Toolkit+SDK+documentation#action=openDocument&res_title=Installing_the_SDK_Playground_SDK1.0&content=pdcontent&sa=true) as you normally would after downloading the SDK from [OpenNTF](http://www.openntf.org/main.nsf/project.xsp?r=project/Social%20Business%20Toolkit%20SDK).
