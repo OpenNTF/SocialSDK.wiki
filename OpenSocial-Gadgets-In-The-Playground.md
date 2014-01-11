@@ -24,6 +24,18 @@ The key to embedded experience gadgets is the embedded experiences data model.  
 }
 ```
 
+## Actions
+Actions contributed from gadgets will be surfaces in the gadgets menu.  Click the button in the gadget toolbar to open the drop down menu.  Actions contributed by your gadget can be found under the Actions menu in the drop down.  If your gadget contributes actions to be invoked on specific type than the actions can be found as sub-menus in the Selections menu.  For example if your gadget contributes an action that should be invoked on an person object than you will find your action under the opensocial.Person menu.
+
+## Selection
+If your gadget listens for selection events you can fire those events from the Selection menu in the gadget toolbar drop down.  Just select the type of object you want published and the container will file a selection event of that type.
+
+## Open Views
+The open views feature allows you to open gadgets and URLs in other parts of the container.  However the Playground does not support all the different types specified in the OpenSocial specification.  In the Playground we always open the gadget or URL in a modal dialog.  However the real-estate of the model dialog is adjusted based on the location you want to open.  For example if you want to open a gadget in the sidebar the modal dialog will have a narrow width and nearly take up the entire height to simulate the amount of real estate in a sidebar.
+
+## Gadget Preferences
+Any preferences that the gadget has can be modified by opening the drop down menu in the gadget toolbar and clicking the Preferences link.  Preferences are not persisted in the Playground, for example once you select a different gadget the gadget preferences will be lost.
+
 # Installation
 Before you install the Playground on Domino 9.x you must have the Domino OpenSocial Component installed on your Domino server.  For more information on how to install the OpenSocial Component on your Domino server see this [technote](http://www-01.ibm.com/support/docview.wss?uid=swg21627468).  After the OpenSocial Component is installed you can then [install the Playground](http://www-10.lotus.com/ldd/appdevwiki.nsf/xpDocViewer.xsp?lookupName=IBM+Social+Business+Toolkit+SDK+documentation#action=openDocument&res_title=Installing_the_SDK_Playground_SDK1.0&content=pdcontent&sa=true) as you normally would after downloading the SDK from [OpenNTF](http://www.openntf.org/main.nsf/project.xsp?r=project/Social%20Business%20Toolkit%20SDK).
 
