@@ -19,7 +19,7 @@ If your app is an XPage app than you should can do a couple of things depending 
 * If you do not have an XPage library than you can add the XPage library com.ibm.xsp.opensocial.
 
 # Registering Your App
-After you have added a dependency to the correct plugin/library, you need to tell the app about the container(s) you want to register to render gadgets.  You can do this in one of two ways.
+After you have added a dependency to the correct plugin/library, you need to tell the app about the container(s) you want to register to render gadgets.  You can do this in one of two ways.  In either case you will need to provide an implementation of [com.ibm.sbt.opensocial.domino.container.ContainerExtPoint](https://github.com/OpenNTF/SocialSDK/blob/master/domino/com.ibm.sbt.opensocial.domino/src/com/ibm/sbt/opensocial/domino/container/ContainerExtPoint.java).  You can find more about this interface below.
 
 ## Extension Point
 You can use an Eclipse extension point to register your container.  This is good for static containers that will not be changing (like being added and removed dynamically by the application).  The name of the extension point is com.ibm.sbt.opensocial.domino.container.  Here is an example of how you can use this extension point in your plugin.xml file.
@@ -32,4 +32,17 @@ You can use an Eclipse extension point to register your container.  This is good
        </container>
     </extension>
  ```
+
+## ContainerExtPointManager.java
+The second way to register your container(s) is with the class [com.ibm.sbt.opensocial.domino.containerContainerExtPointManager](https://github.com/OpenNTF/SocialSDK/blob/master/domino/com.ibm.sbt.opensocial.domino/src/com/ibm/sbt/opensocial/domino/container/ContainerExtPointManager.java).  This class contains two methods called registerContainers and unregisterContainers which allow consumers to register and unregister OpenSocial containers.  Both methods take a Java Collection of classes which implement [ContainerExtPoint](https://github.com/OpenNTF/SocialSDK/blob/master/domino/com.ibm.sbt.opensocial.domino/src/com/ibm/sbt/opensocial/domino/container/ContainerExtPoint.java)  Using ContainerExtPointManager is useful if your application will be dynamically creating and destroying containers.
+
+# ContainerExtPoint
+
+Your implementation of the ContainerExtPoint interface is the most important piece of code you will write when implementing an OpenSocial Container in your app.  This class will tell the OpenSocial implementation on Domino everything about your container.  This is likely one of the interfaces that will evolve over time, you have been warned :)
+
+## getId
+The first and easier method you will need to implement is the getId method.  This method needs to return an id for your container which is going to be unique amongst all other containers on the Domino server.  This includes other copies of the same app running on the same server.
+
+## getContainerConfig
+The getContainerConfig method basically contains configuration for your container.  Currently you should not need to modify the configuration so for this reason we have provided a default implementation of OpenSocialContainerConfig (the return type) that you can use.  Just create a new implementation of [com.ibm.sbt.opensocial.domino.config.DefaultContainerConfig](https://github.com/OpenNTF/SocialSDK/blob/master/domino/com.ibm.sbt.opensocial.domino/src/com/ibm/sbt/opensocial/domino/config/DefaultContainerConfig.java) and return that.
 
