@@ -80,9 +80,10 @@ This assumes your app is running at the root of the Domino server.  Also note th
 # Obtaining A Security Token
 A security token identifies the current user and container within the OpenSocial implementation on Domino.  To get a security token you need to issue a simple GET request to a servlet.  Below are the details.
 
-Request: GET /sbtos/container/stgen
+**Request** 
+GET /sbtos/container/stgen
 
-Query Parameters
+**Query Parameters**
 
 | Parameter Name        | Description                                     |
 | ----------------------|:------------------------------------------------|
@@ -92,7 +93,7 @@ Query Parameters
 | m                     | The module ID, should always be 0.              |
 | u                     | The app url.                                    |
 
-Response
+**Response**
 You will get a JSON response back from the servlet which looks like
 
  ```json
