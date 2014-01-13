@@ -17,3 +17,11 @@ If your app is an XPage app than you should can do a couple of things depending 
 
 * If you have an XPage library that you are using with your XPage app it may make sense to add a dependency on com.ibm.sbt.opensocial.domino to your XPage library.
 * If you do not have an XPage library than you can add the XPage library com.ibm.xsp.opensocial.
+
+# Registering Your App
+After you have added a dependency to the correct plugin/library, you need to tell the app about the container(s) you want to register to render gadgets.  You can do this in one of two ways.
+
+## Extension Point
+You can use an Eclipse extension point to register your container.  This is good for static containers that will not be changing (like being added and removed dynamically by the application).  The name of the extension point is com.ibm.sbt.opensocial.domino.container.
+
+
