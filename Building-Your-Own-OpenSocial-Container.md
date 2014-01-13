@@ -84,8 +84,17 @@ Request: GET /sbtos/container/stgen
 
 Query Parameters
 
-| Parameter Name        | Description                      |
-| ----------------------|:--------------------------------|
-| c                     | The ID of the container.         |
-| d                     | The domain of the container.     |
-| i                     | The app url.                     |
+| Parameter Name        | Description                                     |
+| ----------------------|:------------------------------------------------|
+| c                     | The ID of the container.                        |
+| d                     | The domain of the container.                    |
+| i                     | The app ID.  Any unique ID for your app will do.|
+| m                     | The module ID, should always be 0.              |
+| u                     | The app url.                                    |
+
+Response
+You will get a JSON response back from the servlet which looks like
+
+ ```json
+{"token":"notes%2F%2Frbaxter-macpro%40renovations%2F__85257BC0006BB913.nsf%2F0%2F2F023E051050A52805257C45007225F6%3FOpenDocument:AbcB929dqKlGc_NPtgFaPlG2ef-XEm39pJ2iey65Fw_sFk6rzW0tiHv6GeDwE2awHI5l8cRGIIu3poshUGijmkHkR2NNnP2EqyefvC5msmqBHFdB1rjs5UeVhl_FaePbbqc6FdBuCN18h0tzf7OMWz4K-pH7osg1eWC3nao6-D_hGp1Sqn8OGo2FrlQ0tHtuO3qRoLVLUWn-n21kuED7RHcVdClMabJhn_lK25Myvm5z_nDUy4KxDV0s7JVKl4MzhU7y2d7C91Qd86iqGPuxJPwKsawehm0mBCU8YXigVWx_46bDi8yKiJB3nTq6WeJCoHZ3qjtD-FmWg0oNNqDcWdpyjEl7YMs9COqEUwpyuRrBPIERt9RtfAa14dLPJuGAE4k_xyleyapuwzcnn96E7IOMwu9785LIWdSsYThXgnv6apaWKcYMxBW5nvq-G2kXA13ZG4M95140i7FTVfIxWwEsdfmAcpkcih81uBrz3rQyeynt_ShIOE8X-TL0WWqlFZYQmA_gMIzBA4EiGZrA-B6x-g8","ttl":3600}
+ ```
