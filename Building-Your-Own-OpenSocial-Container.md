@@ -85,7 +85,7 @@ Request: GET /sbtos/container/stgen
 Query Parameters
 
 | Parameter Name        | Description                      |
-| ----------------------|:--------------------------------:|
+| ----------------------|:--------------------------------|
 | c                     | The ID of the container.         |
 | d                     | The domain of the container.     |
 | i                     | The app url.                     |
