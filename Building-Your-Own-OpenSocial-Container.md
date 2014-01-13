@@ -67,3 +67,25 @@ As with the DominoOAuthClient, DominoOAuth2Client has a couple of sub-classes wh
 
 * [com.ibm.sbt.opensocial.domino.oauth.clients.ConnectionsOAuth2Client](https://github.com/OpenNTF/SocialSDK/blob/master/domino/com.ibm.sbt.opensocial.domino/src/com/ibm/sbt/opensocial/domino/oauth/clients/ConnectionsOAuth2Client.java) - This class can be used for Connections OAuth 2.0 client information.  You just have to specify the client ID and secret as well as the authorization and token URLs in the constructor.  See this [wiki page](http://www-10.lotus.com/ldd/appdevwiki.nsf/dx/Getting_Started_with_IBM_Connections_API_via_OAuth) for more information on how to obtain an OAuth 2.0 client ID and secret as well as what the authorization and token URLs are for Connections.
 * [com.ibm.sbt.opensocial.domino.oauth.clients.GoogleOAuth2Client](https://github.com/OpenNTF/SocialSDK/blob/master/domino/com.ibm.sbt.opensocial.domino/src/com/ibm/sbt/opensocial/domino/oauth/clients/GoogleOAuth2Client.java) - This class can be used for Google OAuth 2.0 client information.  You just have to specify the client ID and secret.  For more information on how to obtain an OAuth 2.0 client ID and secret see Google's [developer documentation](https://developers.google.com/console/help/#generatingoauth2).
+
+# Client Code
+The second part of implementing and OpenSocial container is the client side JavaScript code to render a gadget.  The OpenSocial implementation on Domino provides you with all the JavaScript you will need to render gadgets.  To load the JavaScript into your page include the following script tag.
+
+ ```html
+    <script type="text/javascript" src="sbtos/gadgets/js/container:embedded-experiences:open-views:actions:selection.js?c=1&debug=1&container=mycontainer"></script>
+ ```
+
+This assumes your app is running at the root of the Domino server.  Also note the last query parameter, container.  The value of the this parameter must match the id of the container you registered with the OpenSocial implementation.  (The value of getId in your implementation of ContainerExtPoint.)  Next you must get a security token to use with your container.
+
+# Obtaining A Security Token
+A security token identifies the current user and container within the OpenSocial implementation on Domino.  To get a security token you need to issue a simple GET request to a servlet.  Below are the details.
+
+Request: GET /sbtos/container/stgen
+
+Query Parameters
+
+| Parameter Name        | Description                      |
+| ----------------------|:--------------------------------:|
+| c                     | The ID of the container.         |
+| d                     | The domain of the container.     |
+| i                     | The app url.                     |
