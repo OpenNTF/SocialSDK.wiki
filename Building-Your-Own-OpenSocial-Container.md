@@ -9,12 +9,11 @@ In order to render Opensocial gadgets you must be using Domino 9.x and have the 
 
 # Dependencies
 
-# OSGi Bundles
+## OSGi Bundles
 If your app consists of OSGi bundles than you will need to add a dependency on com.ibm.sbt.opensocial.domino.
 
 ## XPage Apps
 If your app is an XPage app than you should can do a couple of things depending on how your XPage is designed.
 
-If you have an XPage library that you are using with your XPage app it may make sense to add a dependency on com.ibm.sbt.opensocial.domino to your XPage library.
-
-If you do not have an XPage library than you can add the XPage library com.ibm.xsp.opensocial.
+* If you have an XPage library that you are using with your XPage app it may make sense to add a dependency on com.ibm.sbt.opensocial.domino to your XPage library.
+* If you do not have an XPage library than you can add the XPage library com.ibm.xsp.opensocial.
