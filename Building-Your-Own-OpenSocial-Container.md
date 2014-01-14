@@ -102,3 +102,36 @@ You will get a JSON response back from the servlet which looks like
   "ttl":3600
 }
  ```
+
+# Using the Container JavaScript
+The final step is to create a container object in your client side JavaScript and use it to render a gadget.  Below is a Dojo Module which constructs the container JavaScript object and uses it to render a gadget.
+
+ ```javascript
+define(['dojo/_base/declare', 'dojo/_base/lang'],
+  function(declare, lang) {
+	return declare([],{
+		constructor : function(response) {
+			this.token = response.token;
+			this.ttl = response.ttl;
+			var config = {};
+			config[osapi.container.ContainerConfig.RENDER_DEBUG] = '1';
+			config[osapi.container.ContainerConfig.GET_CONTAINER_TOKEN] = lang.hitch(this, 'getContainerToken');
+			this.container = new osapi.container.Container(config);
+	        this.site = this.container.newGadgetSite(document.getElementById('gadgetSite'));
+		},
+		
+		getContainerToken : function(result) {
+			result(this.token, this.ttl);
+		},
+		
+		renderGadget : function(url) {
+			this.container.closeGadget(this.site);
+			var renderParams = {};   
+	        renderParams[osapi.container.RenderParam.HEIGHT] = '100%';
+	        renderParams[osapi.container.RenderParam.WIDTH] = '100%';
+			this.container.navigateGadget(this.site, url, {}, 
+	                renderParams);
+		}
+	});
+});
+ ```
