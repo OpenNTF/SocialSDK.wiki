@@ -1,7 +1,9 @@
 **Note: The SBT Wordpress plugin is an experimental plugin.**
 
 Step 1: Copy the file containing your widget code (JavaScript and HTML) into _wordpress_/wp-content/plugins/sbtk-wp/views
+
 Step 2: Open  _wordpress_/wp-content/plugins/sbtk-wp/sbtk-wp.php
+
 Step 3: Create a new function that contains the following code:
 
 `function widget_sbtk_my_widget($args) {
