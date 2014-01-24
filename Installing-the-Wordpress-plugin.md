@@ -4,7 +4,7 @@ Step 1: Clone the SocialSDK repository.
 
 Step 2: Under the Wordpress plugins directory (_PATH TO INSTALL DIR_/wp-content/plugins/) create a folder called **sbtk-wp**.
 
-Step 3: Copy the contents of SocialSDK/php/wordpress-plugin into wordpress/wp-content/plugins/sbtk-wp.
+Step 3: Copy the contents of SocialSDK/php/wordpress-plugin/src into wordpress/wp-content/plugins/sbtk-wp.
 
 Step 4: Log into your Wordpress administrator page and go to "Plugins" -> "Installed Plugins". Activate the plugin called **Social Business Toolkit integration plugin**.
 
