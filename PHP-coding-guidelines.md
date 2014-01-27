@@ -2,7 +2,7 @@
 The PHP core and Moodle block follow the [Zend Coding Standard for PHP](http://framework.zend.com/manual/1.12/en/coding-standard.coding-style.html). The only deviation from these guidelines is the class documentation: Classes are required to contain the IBM copyright notice and may only contain a description and @author tag (other tags are optional). An example is as follows:
 
 /*
- * © Copyright IBM Corp. 2013
+ \* © Copyright IBM Corp. 2013
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
