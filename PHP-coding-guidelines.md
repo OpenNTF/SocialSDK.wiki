@@ -21,5 +21,7 @@ The Wordpress plugin (SocialSDK/php/wordpress-plugin) follows the official Wordp
 
 Widget files must be contained in /views/widgets and must be pre-fixed with **ibm-sbtk** and end in **.php**
 
+Widget functions must be prefixed with **ibm_sbtk** to avoid potential collisions.
+
 # Naming conventions
 Tuples written to a database as part of either the PHP Core, Moodle block or Wordpress plugin must be prefixed with **ibm-sbtk-** in order to prevent conflicts with any other 3rd party applications.
