@@ -48,5 +48,10 @@ about connections configuration: http://publib.boulder.ibm.com/infocenter/ltscnn
 # Miscellaneous problems
 
 ## No Method Found Exception
-Exception no method found: org/apache/http/client/methods/HttpUriRequest in might happen Websphere Application server deployment; this is a known issue with non recent WebSphere versions. Check this PM for update level required to run the SBT: http://www-01.ibm.com/support/docview.wss?uid=swg1PM74259
-http://www-01.ibm.com/support/docview.wss?uid=swg1PM74259
+An exception No Method Found: org/apache/http/client/methods/HttpUriRequest might happen in a Websphere Application server deployment; this is a known issue with non recent WebSphere versions. 
+
+Check this PM for update level required to run the SBT: http://www-01.ibm.com/support/docview.wss?uid=swg1PM74259
+
+As a temporary workaround, set the class loader as parent last for _both_ the ear and the single modules
+`Applications > Websphere Enterprise Applications > YourApplication > Class loading and update detection`
+`Applications > Websphere Enterprise Applications > YourApplication > Manage Modules > YourModule`
