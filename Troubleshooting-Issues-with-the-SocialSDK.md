@@ -44,3 +44,9 @@ about connections configuration: http://publib.boulder.ibm.com/infocenter/ltscnn
 4. Assure that the SDK requests are made toward a domain matching the domain of the LTPA token according to the cookie matching rules (this usually means having the app deployed in a subdomain, see http://stackoverflow.com/questions/1062963/how-do-browser-cookie-domains-work ).
 5. Open your application and check at any request made from the SDK that the LTPA cookie is sent by the browser. The browser will forward the token only if the application reside in a valid domain - the same or a subdomain of the cookie domain noted in 3
 6. Check in the server log the presence of the LTPA token in the request's header made to connection/smartcloud. 
+
+# Miscellaneous problems
+
+## No Method Found Exception
+Exception no method found: org/apache/http/client/methods/HttpUriRequest in might happen Websphere Application server deployment; this is a known issue with non recent WebSphere versions. Check this PM for update level required to run the SBT: http://www-01.ibm.com/support/docview.wss?uid=swg1PM74259
+http://www-01.ibm.com/support/docview.wss?uid=swg1PM74259
