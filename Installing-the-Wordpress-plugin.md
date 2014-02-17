@@ -11,7 +11,7 @@ There are two ways of installing the plugin; the first (and more tedious) method
 
 **Step 4**: Now we deploy the plugin. Copy the contents of SocialSDK/php/wordpress-plugin-1.0/src/ to wordpress/wp-content/plugins/ibm-sbtk/. Replace files if prompted.
 
-**Step 5**: Replace the core header with the header provided by the plugin: Copy the header.php from SocialSDK/php/wordpress-plugin-1.0/src/views/includes/ into wordpress/wp-content/plugins/ibm-sbtk/core/views/includes/header.php (replacing the existing header.php).
+**Step 5**: Copy the views into the core: Copy the views folder from SocialSDK/php/wordpress-plugin-1.0/src/views/ into wordpress/wp-content/plugins/ibm-sbtk/core/views
 
 **Step 6**: Log into your Wordpress administrator page and go to "Plugins" -> "Installed Plugins". Activate the plugin called **Social Business Toolkit integration plugin**.
 
