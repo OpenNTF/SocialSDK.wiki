@@ -1,10 +1,19 @@
 If you are experiencing problems with the plugin, try the following:
 
 
-* Log into your Wordpress administrator page and go to "Plugins" -> "Installed Plugins" and try reactivating the plugin (first click "deactivate" - this will clear any lingering settings / old plugin data - then click "activate"). **Note: You will lose any custom widgets that you created using the inbuilt SBT widgets editor.**
+* Log into your Wordpress administrator page and go to "Plugins" -> "Installed Plugins" and try reactivating the plugin (first click "deactivate" - this will clear any lingering settings / old plugin data - then click "activate"). Clear your browser's cache and cookies.
 
-* Ensure that your endpoint is configured correctly. Go to "Settings" -> "SBTK Settings".
+* Ensure that your endpoint is configured correctly. Go to "Settings" -> "IBM Connections Toolkit".
 
-* Open _wordpress_/wp-content/plugins/sbtk-wp/config.php - Go to the bottom of the file. Ensure that the last line: `require_once ('sbridge.php');` is commented or does not exist (or delete it just to be safe - alternatively edit sbridge.php so that the path pointing to the session file is r/w by Wordpress).
+* If you are experiencing trouble with OAuth, clear your browser's cache and cookies.
 
-* If you are experiencing trouble with OAuth, clear your browser's cache. Then run http://your-wordpress-domain.com/wp-content/plugins/sbtk-wp/samples/delete-token-sample.php  (adjust URL as needed).
+* A common issue is that PHP's cryptography extension is not enabled or installed.
+**Error**:
+Fatal error: Call to undefined function mcrypt_encrypt() in /home/benjamin/PHPWorkspace/wordpress2/wp-content/plugins/ibm-sbtk/core/models/CredentialStore.php on line 96
+
+**Solution**: Find the location of your php.ini using php -i |grep "php.ini"
+Open the file. Allow the php mcrypt extension by removing the “;” from ;extension=php_mcrypt
+
+If the entry does not exist, install php mcrypt using  **sudo apt-get install php5-mcrypt**
+
+Restart apache: **sudo service apache2 restart**
