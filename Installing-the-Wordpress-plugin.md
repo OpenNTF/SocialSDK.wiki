@@ -1,5 +1,7 @@
 This page serves as a guide to developers who want to install the SBTK Wordpress plugin. **Note that this is an experimental plugin.**
 
+This plugin requires the PHP mcrypt extension.
+
 # Installing the plugin
 There are two ways of installing the plugin; the first (and more tedious) method is described below, and involves you cloning this repository and then manually copying the needed files into place. The second method is easier; just download the latest build and copy the plugin into your Wordpress plugins directory.
 
@@ -22,3 +24,15 @@ There are two ways of installing the plugin; the first (and more tedious) method
 **Step 9**: Go to "Appearance" -> "Widgets". Drag the desired SBTK widget onto your page.
 
 **Step 10**: Done.
+
+# Troubleshooting
+The most common issue is that PHP's cryptography extension is not enabled or installed.
+**Error**:
+Fatal error: Call to undefined function mcrypt_encrypt() in /home/benjamin/PHPWorkspace/wordpress2/wp-content/plugins/ibm-sbtk/core/models/CredentialStore.php on line 96
+
+**Solution**: Find the location of your php.ini using php -i |grep "php.ini"
+Open the file. Allow the php mcrypt extension by removing the “;” from ;extension=php_mcrypt
+
+If the entry does not exist, install php mcrypt using  **sudo apt-get install php5-mcrypt**
+
+Restart apache: **sudo service apache2 restart**
