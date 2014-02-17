@@ -15,7 +15,7 @@ There are two ways of installing the plugin; the first (and more tedious) method
 
 **Step 6**: Log into your Wordpress administrator page and go to "Plugins" -> "Installed Plugins". Activate the plugin called **Social Business Toolkit integration plugin**.
 
-**Step 7**: Go to "Settings" -> "IBM Connect Settings". Ensure that your endpoint is configured correctly. Click "Save".
+**Step 7**: Go to "Settings" -> "IBM Connections Toolkit". Ensure that your endpoint is configured correctly. Click "Save".
 
 **Step 8**: Go to "Appearance" -> "Widgets". Drag the desired SBTK widget onto your page.
 
