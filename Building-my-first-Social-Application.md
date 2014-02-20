@@ -75,6 +75,7 @@ Note: This process will take ~5 mins depending on your network connection
 1. You will be prompted to log on using your Greenhouse credentials
 
 
+![My Social Sample](https://raw2.github.com/wiki/OpenNTF/SocialSDK/images/mysocial.png)
 
 
 
