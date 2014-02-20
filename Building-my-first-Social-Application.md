@@ -35,28 +35,33 @@ Note: This process will take ~5 mins depending on your network connection
 
 1. Edit the context.xml file and add the following lines at the bottom: 
 
+```
     <!-- Configures the location of a sbt.properties file which 
          contains the configuration properties for use with the Social Business Toolkit -->
     
     <Resource name="url/ibmsbt-sbtproperties" auth="Container" type="java.net.URL" 
 
 	      factory="com.ibm.commons.runtime.naming.UrlFactory" url="sbt.properties" />
-
+```
 
 1. Create a new file under the server called sbt.properties and include the following lines:
 
+```
     connectionsBasic.url=https://greenhouse.lotus.com
 
     connectionsBasic.apiVersion=4.0
+```
 
 
 ### Import Required Projects
 
 1. Use Import -> Maven -> Maven Existing Projects to import the following two projects
 
+```
     <Local Git repository path>\SocialSDK\sdk\com.ibm.sbt.web
 
     <Local Git repository path>\SocialSDK\samples\j2ee\templates\mysocial.webapp
+```
 
 
 ### Run Projects on Tomcat
