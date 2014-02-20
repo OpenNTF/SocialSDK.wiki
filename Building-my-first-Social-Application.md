@@ -59,4 +59,17 @@ Note: This process will take ~5 mins depending on your network connection
     <Local Git repository path>\SocialSDK\samples\j2ee\templates\mysocial.webapp
 
 
+### Run Projects on Tomcat
+
+1. Right click on Server and use Add and Remove to add the two projects to Tomcat server
+
+1. Start Tomcat
+
+1. Open browser and navigate to: http://localhost:8080/mysocial.webapp/
+
+1. You will be prompted to log on using your Greenhouse credentials
+
+
+
+
 
