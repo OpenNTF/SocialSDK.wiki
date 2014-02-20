@@ -25,6 +25,8 @@ Note: This process will take ~5 mins depending on your network connection
 
 ### Configure Tomcat server
 
+1. Switch to the "Java EE" perspective
+
 1. Open the Servers view
 
 1. Click the link to create a new server
