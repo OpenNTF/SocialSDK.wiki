@@ -5,6 +5,7 @@
 1. [Apache Tomcat](http://tomcat.apache.org/download-70.cgi) (7.0.5.2)
 
 
+
 ### Clone the SocialSDK Git repository
 
 1. Launch Eclipse and switch to the "Git Repository Exploring" perspective
@@ -21,5 +22,9 @@
 
 Note: This process will take ~5 mins depending on your network connection
 
+
+### Configure Tomcat server
+
+1. 
 
 
