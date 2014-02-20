@@ -2,7 +2,7 @@
 
 1. [Eclipse IDE for Java EE Developers](https://www.eclipse.org/downloads/) (Kepler)
 
-1. [Apache Tomcat](http://tomcat.apache.org/download-70.cgi) (7.0.5.2)
+1. [Apache Tomcat](http://tomcat.apache.org/download-70.cgi) (7.0.50)
 
 
 
@@ -25,6 +25,20 @@ Note: This process will take ~5 mins depending on your network connection
 
 ### Configure Tomcat server
 
-1. 
+1. Open the Servers view
 
+1. Click the link to create a new server
+
+1. Create an Tomcat v7.0 Server using your locally install Apache Tomcat
+
+1. Open the newly create server in the Project Explorer view
+
+1. Edit the context.xml file and add the following lines at the bottom: 
+
+`    
+    <!-- Configures the location of a sbt.proeprties file which 
+         contains the configuration proeprties for use with the Social Business Toolkit -->
+    <Resource name="url/ibmsbt-sbtproperties" auth="Container" type="java.net.URL" 
+		factory="com.ibm.commons.runtime.naming.UrlFactory" url="sbt.properties" />
+`
 
