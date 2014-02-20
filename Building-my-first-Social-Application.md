@@ -36,9 +36,12 @@ Note: This process will take ~5 mins depending on your network connection
 1. Edit the context.xml file and add the following lines at the bottom: 
 
 `    
-    <!-- Configures the location of a sbt.proeprties file which 
-         contains the configuration proeprties for use with the Social Business Toolkit -->
+    <!-- Configures the location of a sbt.properties file which 
+         contains the configuration properties for use with the Social Business Toolkit -->
+    
     <Resource name="url/ibmsbt-sbtproperties" auth="Container" type="java.net.URL" 
-		factory="com.ibm.commons.runtime.naming.UrlFactory" url="sbt.properties" />
+
+	      factory="com.ibm.commons.runtime.naming.UrlFactory" url="sbt.properties" />
+
 `
 
