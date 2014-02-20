@@ -55,4 +55,8 @@ Note: This process will take ~5 mins depending on your network connection
 1. Use Import -> Maven -> Maven Existing Projects to import the following two projects
 
     <Local Git repository path>\SocialSDK\sdk\com.ibm.sbt.web
+
     <Local Git repository path>\SocialSDK\samples\j2ee\templates\mysocial.webapp
+
+
+
