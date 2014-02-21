@@ -19,9 +19,9 @@ The PHP core and Moodle block follow the [Zend Coding Standard for PHP](http://f
 # Wordpress plugin
 The Wordpress plugin (SocialSDK/php/wordpress-plugin) follows the official Wordpress coding standards specified in the [Core Contributor Handbook](http://make.wordpress.org/core/handbook/coding-standards/php/).
 
-Widget files must be contained in /views/widgets and must be pre-fixed with **ibm-sbtk** and end in **.php**
+Widget files must be contained in /views/widgets and must be pre-fixed with **ibm-sbt** and end in **.php**
 
-Widget functions must be prefixed with **ibm_sbtk** to avoid potential collisions.
+Widget functions must be prefixed with **ibm_sbt** to avoid potential collisions.
 
 # Naming conventions
-Tuples written to a database as part of either the PHP Core, Moodle block or Wordpress plugin must be prefixed with **ibm-sbtk-** in order to prevent conflicts with any other 3rd party applications.
+Tuples written to a database as part of either the PHP Core, Moodle block or Wordpress plugin must be prefixed with **ibm-sbt-** in order to prevent conflicts with any other 3rd party applications.
