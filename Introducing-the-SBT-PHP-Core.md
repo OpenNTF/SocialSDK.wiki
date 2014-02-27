@@ -29,7 +29,7 @@ SBTKPlugin controller handles the plugin creation - it creates the header and co
 
 The view handles the HTML generation. The config data is passed to the view (views should never have access to anything but the config data and html/js) by the controllers.
 
-As can be inferred from the above diagram, events typically cause a controller to access or change a model, or view, or both. Whenever a controller changes a model’s data or properties, all dependent views are automatically updated. Similarly, whenever a controller changes a view, for example, by revealing areas that were previously hidden, the view gets data from the underlying model to refresh itself.
+Events typically cause a controller to access or change a model, or view, or both. Whenever a controller changes a model’s data or properties, all dependent views are automatically updated. Similarly, whenever a controller changes a view, for example, by revealing areas that were previously hidden, the view gets data from the underlying model to refresh itself.
 
 # Authentication
 The project currently handles basic authentication, OAuth 1.0 and OAuth 2.0 using Guzzle (which in turn relies on cURL). 
