@@ -15,9 +15,6 @@ In order to allow the same level of extensibility that we have in the Java API, 
 
 * **autoload.php** – Automatically determines the project's root directory (by searching for the root ID file ibm-sbt-sdk-root-id.php) and is responsible for loading required classes / dependencies.
 
-
-The core also contains samples/ which contains sample snippets. Its structure corresponds to that of com.ibm.sbt.sample-web.
-
 The essential concept behind MVC is to allow programmers to separate data from application logic and visual presentation. That is, the MVC pattern is based on the separation of objects into one of three categories — models for maintaining data, views for displaying all or a portion of the data, and controllers for handling events that affect the model or view(s). 
 
 Because of this separation, multiple views and controllers can interface with the same model. Even new types of views and controllers that never existed before can interface with a model without forcing a change in the model design.
