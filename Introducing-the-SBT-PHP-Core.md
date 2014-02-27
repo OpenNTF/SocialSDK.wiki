@@ -32,7 +32,7 @@ The view handles the HTML generation. The config data is passed to the view (vie
 As can be inferred from the above diagram, events typically cause a controller to access or change a model, or view, or both. Whenever a controller changes a model’s data or properties, all dependent views are automatically updated. Similarly, whenever a controller changes a view, for example, by revealing areas that were previously hidden, the view gets data from the underlying model to refresh itself.
 
 # Authentication
-The project currently handles basic authentication (using Guzzle) and OAuth 1.0 using a modified version of the OAuth PHP library available via http://code.google.com/p/oauth-php/ (released under the MIT licence). Both libraries in turn rely on cURL. 
+The project currently handles basic authentication, OAuth 1.0 and OAuth 2.0 using Guzzle (which in turn relies on cURL). 
 
 **Note:** SmartCloud only supports PLAINTEXT for OAuth 1.0 – consequently the protocol will fail if other signanure methods, such as HMAC-SHA1 are used. Further more, SmartCloud does not support the x-oauth-body-signature field. 
 
