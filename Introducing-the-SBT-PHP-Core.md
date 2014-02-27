@@ -15,7 +15,6 @@ In order to allow the same level of extensibility that we have in the Java API, 
 
 * **autoload.php** – Automatically determines the project's root directory (by searching for the root ID file ibm-sbt-sdk-root-id.php) and is responsible for loading required classes / dependencies.
 
-* **sbridge.php** - Session bridge configuration to share session objects with third parties apps as required
 
 The core also contains samples/ which contains sample snippets. Its structure corresponds to that of com.ibm.sbt.sample-web.
 
