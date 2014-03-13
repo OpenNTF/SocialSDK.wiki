@@ -1,4 +1,4 @@
-This page serves as a guide to developers who want to install the IBM Connections Toolkit Moodle block. **Note that this is an experimental block.**
+This page serves as a guide to developers who want to install the IBM Connections Toolkit Moodle block. **This block requires you to run Moodle using HTTPS**
 
 There are two ways of installing the block. The first is if you already have a packaged block at hand. In that case, simply unzip it into _moodle_/blocks and proceed to **step 9**. If not, you will have to manually piece the files together. If this is the case, proceed to **step 1** below to learn how to do this.
 
