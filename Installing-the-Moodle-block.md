@@ -18,7 +18,7 @@ There are two ways of installing the block. The first is if you already have a p
 
 **Step 8:** Replace the core header with the Moodle-specific header implementation. Copy SocialSDK/php/moodle-block/src/core/views/includes/header.php into _moodle_/blocks/ibmsbt/core/views/includes/ and replace the existing file.
 
-**Step 9:** Log into Moodle (or if already logged in, refresh your current page). You will be prompted by the Moodle upgrade wizard to register / install the new block. Click Accept / Install (button label may differ between versions). The block will now appear as "IBM Connections Toolkit" under your "Add a block" tab (to make this tab visible turn editing on - see Moodle documentation for detailed instructions). Once you added a new block, you can configure it. 
+**Step 9:** Make sure that the permissions for the block are set correctly (Moodle needs to be able to read the contents of **ibmsbt**). Then log into Moodle (or if already logged in, refresh your current page). You will be prompted by the Moodle upgrade wizard to register / install the new block. Click Accept / Install (button label may differ between versions). The block will now appear as "IBM Connections Toolkit" under your "Add a block" tab (to make this tab visible turn editing on - see Moodle documentation for detailed instructions). Once you added a new block, you can configure it. 
 
 **Step 10:** Go to "Site Administration" -> "Plugins" -> "Blocks" -> "IBM Connections Toolkit". Ensure that your SDK deploy directory is correct and that you are including the correct Dojo or jQuery version.
 
