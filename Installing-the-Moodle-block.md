@@ -14,7 +14,7 @@ There are two ways of installing the block. The first is if you already have a p
 
 **Step 6:** Add the JS SDK to the moodle block. To do this, copy the contents of SDKWorkspace/SocialSDK/sdk/com.ibm.sbt.web/src/main/webapp into _moodle_/blocks/ibmsbt/core/system/libs/js-sdk
 
-**Step 7:** Download and install PHP Guzzle 3.8 (https://github.com/guzzle/guzzle/tree/v3.8.0) into _moodle_/blocks/ibmsbt/core/system/libs/vendor
+**Step 7:** Download and install PHP Guzzle 3.8.0 (https://github.com/guzzle/guzzle/tree/v3.8.0) into _moodle_/blocks/ibmsbt/core/system/libs/vendor
 
 **Step 8:** Replace the core header with the Moodle-specific header implementation. Copy SocialSDK/php/moodle-block/src/core/views/includes/header.php into _moodle_/blocks/ibmsbt/core/views/includes/ and replace the existing file.
 
