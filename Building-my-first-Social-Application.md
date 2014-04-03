@@ -4,6 +4,8 @@
 
 1. [Apache Tomcat](http://tomcat.apache.org/download-70.cgi) (7.0.50)
 
+1. Please set Java → Compiler → JDK Compliance Level: 1.6
+
 
 
 ### Clone the SocialSDK Git repository
