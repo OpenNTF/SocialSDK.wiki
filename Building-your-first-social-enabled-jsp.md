@@ -32,11 +32,7 @@ add the dependency to com.ibm.sbt.core in the pom.xml file from the pom editor
 
 ![The pom.xml editor's dependency tab](https://www.ibmdw.net/social/wp-content/uploads/sites/12/2014/04/byfssdkjsp12.png)
 
-Press add and enter the properties for the dependency to the core project
-
-![Edit the dependency properties](https://www.ibmdw.net/social/wp-content/uploads/sites/12/2014/04/byfssdkjsp14.png)
-
-You should have this fragment added to the pom.xml afterward, under the dependencies node:
+Go to the pom.xml tab and in the source add this under the dependencies node:
 ```
     <dependency>
     	<groupId>com.ibm.sbt</groupId>
