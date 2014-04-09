@@ -9,7 +9,8 @@
   		AllowOverride None
  		Order allow,deny
  		allow from all
-  	</Directory><
+  	</Directory>
+
 3. Restart apache using **sudo service apache2 restart**
 4. Install a new moodle instance by navigating your browser to: https://localhost/moodle-unit-testing. Configure it to use the database created in step 1.
 5. Install the ibmsbt block
