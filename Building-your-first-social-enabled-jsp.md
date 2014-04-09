@@ -4,6 +4,9 @@
 
 1. [The Eclipse Maven connector](http://eclipse.org/m2e/download/)
 
+Install it from the Help -> Install New Software... menu
+![Install New Software menu page](https://www.ibmdw.net/social/wp-content/uploads/sites/12/2014/04/byfssdkjsp4.png)
+
 1. [Apache Tomcat](http://tomcat.apache.org/download-70.cgi) (7.0.50)
 
 1. Please set Java → Compiler → JDK Compliance Level: 1.6
@@ -15,9 +18,25 @@ Launch Eclipse and open the "File->New->Project..." wizard
 
 Select Maven Project
 
+![Maven Project wizard selection](https://www.ibmdw.net/social/wp-content/uploads/sites/12/2014/04/byfssdkjsp9.png)
+
 In the "New Maven Project" wizard, select the archetype maven-archetype-webapp
 
-add the dependency to com.ibm.sbt.core in the pom.xml file
+![Maven webapp archetype selection](https://www.ibmdw.net/social/wp-content/uploads/sites/12/2014/04/byfssdkjsp10.png)
+
+insert a group and a name for your project, in this sample we used sbt:test
+
+![Entering the project properties](https://www.ibmdw.net/social/wp-content/uploads/sites/12/2014/04/byfssdkjsp11.png)
+
+add the dependency to com.ibm.sbt.core in the pom.xml file from the pom editor
+
+![The pom.xml editor's dependency tab](https://www.ibmdw.net/social/wp-content/uploads/sites/12/2014/04/byfssdkjsp12.png)
+
+Press add and enter the properties for the dependency to the core project
+
+![Edit the dependency properties](https://www.ibmdw.net/social/wp-content/uploads/sites/12/2014/04/byfssdkjsp14.png)
+
+You should have this fragment added to the pom.xml afterward, under the dependencies node:
 ```
     <dependency>
     	<groupId>com.ibm.sbt</groupId>
@@ -25,6 +44,9 @@ add the dependency to com.ibm.sbt.core in the pom.xml file
     	<version>1.0.1</version>
     </dependency>
 ```
+
+
+
 
 Replace the WEB-INF/web.xml with this one, containing the required servlet configuration to handle authentication and context initialization:
 
@@ -76,7 +98,7 @@ Replace the WEB-INF/web.xml with this one, containing the required servlet confi
 </web-app>
 ```
 
-### Configure the SBTK
+### Configure the Social Business Toolkit
 Create a managed-beans.xml file under WEB-INF
 
 this files holds the definitions for the REST endpoints available to the toolkit
@@ -190,12 +212,15 @@ connections.url=https://qs.renovations.com:444
 connections.authenticationPage=/sbt/loginForm.html?endpoint=connections
 connections.authenticationService=communities/service/atom/communities/my
 connections.apiVersion=4.0
-connections.loginUrl=/context-root/loginForm.html?endpoint=connections
+connections.loginUrl=/test/loginForm.html?endpoint=connections
 ```
 
-Make sure connections.loginUrl property points to a valid login page. This URL is absolute, i.e. change context root to your war context root.
+Make sure connections.loginUrl property points to a valid login page. This URL is absolute: in this sample we called the project test, hence the URL point to the test project context root.
 
-You can add this authentication page to your project instead of creating one from scratch:
+If you deploy your WAR under a different context root, change the URL to reflect that.
+
+
+Add this authentication page to your project instead of creating one from scratch:
 ```
 <html>
 <head>
@@ -323,3 +348,23 @@ and start adding Social features. In example, this page will allow yo to view yo
 </body>
 </html>
 ```
+
+### Deploy the application to Tomcat
+
+1. Switch to the "Java EE" perspective
+
+1. Open the Servers view
+
+1. Click the link to create a new server
+
+1. Create an Tomcat v7.0 Server using your locally install Apache Tomcat
+
+1. Open the newly create server in the Project Explorer view
+
+1. Right click on Server and use Add and Remove to add the two projects to Tomcat server
+
+1. Start Tomcat
+
+1. Open browser and navigate to: http://localhost:8080/test/
+
+1. You will be prompted to log on using your Connections credentials
