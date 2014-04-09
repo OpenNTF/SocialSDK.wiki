@@ -4,7 +4,9 @@
 2. Edit /etc/apache2/sites-available/default-ssl and insert the following:
 
 > 	 Alias /moodle-unit-testing "/path/to/moodle/moodle-unit-testing/"
+
   	<Directory /path/to/moodle/moodle-unit-testing/>
+
   		Options Indexes FollowSymLinks MultiViews
   		AllowOverride None
  		Order allow,deny
