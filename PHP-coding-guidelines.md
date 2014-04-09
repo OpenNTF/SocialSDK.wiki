@@ -15,6 +15,11 @@ The PHP core and Moodle block follow the [Zend Coding Standard for PHP](http://f
 >  implied. See the License for the specific language governing
 >  permissions and limitations under the License.
 
+You should run PHP CodeSniffer using the rulset (at the root of the PHP directory; php/ruleset.xml) against the file that you are to commit and fix any errors that it might report.
+
+Run PHP CodeSniffer using the -n flag. For example:
+`phpcs -n --standard=~/SocialSDK/php/ruleset.xml php-core/src/autoload.php > ~/phpcs_report`
+
 
 # Wordpress plugin
 The Wordpress plugin (SocialSDK/php/wordpress-plugin) follows the official Wordpress coding standards specified in the [Core Contributor Handbook](http://make.wordpress.org/core/handbook/coding-standards/php/).
