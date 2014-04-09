@@ -17,6 +17,15 @@ Select Maven Project
 
 In the "New Maven Project" wizard, select the archetype maven-archetype-webapp
 
+add the dependency to com.ibm.sbt.core in the pom.xml file
+```
+    <dependency>
+    	<groupId>com.ibm.sbt</groupId>
+    	<artifactId>com.ibm.sbt.core</artifactId>
+    	<version>1.0.1</version>
+    </dependency>
+```
+
 Replace the WEB-INF/web.xml with this one, containing the required servlet configuration to handle authentication and context initialization:
 
 
