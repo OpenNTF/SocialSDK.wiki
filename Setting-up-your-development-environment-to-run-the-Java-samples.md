@@ -1,0 +1,3 @@
+There are two ways in which you can get setup. The first is by downloading the complete Eclipse workspace with the samples and a local Tomcat server along with the SDK from our [OpenNTF space]( http://ibmsbt.openntf.org/main.nsf/project.xsp?r=project/Social Business Toolkit SDK/releases ). 
+
+The second way is to clone this repository, then open Eclipse and import com.ibm.sbt.web. To resolve the jar dependencies, run a Maven install (right click on the pom.xml -> run as -> maven install).
