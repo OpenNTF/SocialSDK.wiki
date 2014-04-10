@@ -217,6 +217,7 @@ If you deploy your WAR under a different context root, change the URL to reflect
 
 
 Add this authentication page to your project instead of creating one from scratch:
+It should match the page in the connections.loginUrl property, so name it loginForm.tml and place it beside the index.jsp page:
 ```
 <html>
 <head>
