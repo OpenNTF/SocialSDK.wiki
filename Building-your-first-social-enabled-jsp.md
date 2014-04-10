@@ -205,19 +205,15 @@ environments=Default:defaultEnvironment
 
 # Connections Basic Endpoint Parameters
 connections.url=https://qs.renovations.com:444
-connections.authenticationPage=/sbt/loginForm.html?endpoint=connections
+connections.authenticationPage=/test/loginForm.html?endpoint=connections
 connections.authenticationService=communities/service/atom/communities/my
 connections.apiVersion=4.0
 connections.loginUrl=/test/loginForm.html?endpoint=connections
 ```
 
-Make sure connections.loginUrl property points to a valid login page. This URL is absolute: in this sample we called the project test, hence the URL point to the test project context root.
-
-If you deploy your WAR under a different context root, change the URL to reflect that.
-
 
 Add this authentication page to your project instead of creating one from scratch:
-It should match the page in the connections.loginUrl property, so name it loginForm.tml and place it beside the index.jsp page:
+It should match the page in the connections.loginUrl property, so name it loginForm.tml and place it beside the index.jsp page under webapp:
 ```
 <html>
 <head>
@@ -307,8 +303,7 @@ function getArgsMap(){
 
 ### Share Connections content from a jsp
 
-Now everything is in place to start using the Social Business Toolkit. Edit your jsp, i.e. index.jsp,
-and start adding Social features. In example, this page will allow yo to view your communities:
+Now everything is in place to start using the Social Business Toolkit. Edit your jsp 'index.jsp' and start adding Social features:
 ```
 <%@page import="java.io.PrintWriter"%>
 <%@page import="com.ibm.commons.runtime.Application"%>
@@ -358,7 +353,7 @@ and start adding Social features. In example, this page will allow yo to view yo
 
 1. Open the newly create server in the Project Explorer view
 
-1. Right click on Server and use Add and Remove to add the two projects to Tomcat server
+1. Right click on Server and use Add and Remove to add the 'test' projects to Tomcat server
 
 1. Start Tomcat
 
