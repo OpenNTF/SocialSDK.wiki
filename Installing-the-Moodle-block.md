@@ -16,7 +16,7 @@ There are two ways of installing the block. The first is if you already have a p
 
 **Step 7:** Download and install PHP Guzzle 3.8.0 (https://github.com/guzzle/guzzle/tree/v3.8.0) into _moodle_/blocks/ibmsbt/core/system/libs/vendor
 
-**Step 8:** Replace the core header with the Moodle-specific header implementation. Copy SocialSDK/php/moodle-block/src/core/views/includes/header.php into _moodle_/blocks/ibmsbt/core/views/includes/ and replace the existing file.
+**Step 8:** Replace the core header with the Moodle-specific header implementation. Copy SocialSDK/php/moodle-block/src/core/views/includes/header.php into _moodle_/blocks/ibmsbt/core/views/includes/ and replace the existing file. Then edit _moodle_/blocks/ibmsbt/security-config.php and specify your passphrase (edit the value of $your_secret_phrase on line 28). 
 
 **Step 9:** Make sure that the permissions for the block are set correctly (Moodle needs to be able to read the contents of **ibmsbt**). Then log into Moodle (or if already logged in, refresh your current page). You will be prompted by the Moodle upgrade wizard to register / install the new block. Click Accept / Install (button label may differ between versions). The block will now appear as "IBM Connections Toolkit" under your "Add a block" tab (to make this tab visible turn editing on - see Moodle documentation for detailed instructions). Once you added a new block, you can configure it. 
 
