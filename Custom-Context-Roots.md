@@ -73,7 +73,7 @@ A basic connections bean might look like this:
     </managed-property>
 </managed-bean>
 ```
-To map _forums_ to _customforums_, add a new <managed-property> element, called serviceMappings, to the managed-bean.
+To map _forums_ to _customforums_, add a new `<managed-property>` element, called serviceMappings, to the managed-bean.
 ```
 <managed-property>
     <property-name>serviceMappings</property-name>
@@ -87,7 +87,7 @@ To map _forums_ to _customforums_, add a new <managed-property> element, called 
 ```
 Restart your server and you're done! All requests to the forum service will now go through _customforums_ instead of _forums_.
 
-You can add multiple <map-entry> elements insides the <map-entries> element. 
+You can add multiple `<map-entry>` elements insides the `<map-entries>` element. 
 
 ```
 <managed-property>
