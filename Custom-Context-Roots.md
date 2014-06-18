@@ -2,7 +2,7 @@ In your Connections deployment, you may have defined custom context roots for yo
 
 For example, the root of the files application is usually mapped to _`https://exampleConnections.com/files`_.
  
-It could be the case that it was changed to _`https://exampleConnections.com/myfiles`_, _`https://exampleconnsrv.com/filesContext`_ etc. 
+It could be the case that this was changed to be _`https://exampleConnections.com/myfiles`_ or _`https://exampleconnsrv.com/filesContext`_, for example.
 
 In this article you'll learn how to configure this in the SDK.
 
