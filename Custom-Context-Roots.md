@@ -5,7 +5,7 @@ It could be the case that it was changed to _https://exampleConnections.com/myfi
 
 In this article you'll learn how to configure this in the SDK.
 
-### Standard Context Roots
+#### Standard Context Roots
 You can view an atom feed containing the configuration of all services if you know one context root. The easiest way is to go to _https://exampleConnections.com_, and when it brings you to the homepage use the homepage context root to find the rest. 
 The typical homepage is:
 _https://exampleConnections.com/homepage/web/updates/#myStream/imFollowing/all_
@@ -40,7 +40,7 @@ So we then go to _https://exampleConnections.com/homepage/serviceconfig_ and see
 
 We can see that activities is mapped to _/activities_, and homepage is mapped to _/homepage_, but forums is mapped to _/customforums_
 
-### Configuring the SDK to use the new Context Root
+#### Configuring the SDK to use the new Context Root
 Open up your managed-beans.xml configuration file and find the endpoint that you are using to make requests. 
 A basic connections bean might look like this:
 
@@ -86,5 +86,5 @@ To map forums to customforums, add a new managed-property, called serviceMapping
 ```
 Restart your server and you're done! All requests to the forum service will now go through _customforums_ instead of _forums_.
 
-#### connections -> common
+##### connections -> common
 Special mention is given to this as it's a commonly used service mapping. The activitystream service sends requests through _exampleConnections.com/connections_, but this is often mapped to _exampleConnections.com/common_. Follow the same procedure as with the forums service to correct this behaviour.
