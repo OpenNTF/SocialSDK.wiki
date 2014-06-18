@@ -4,7 +4,7 @@ For example, the root of the files application is usually mapped to _`https://ex
  
 It could be the case that this was changed to be _`https://exampleConnections.com/myfiles`_ or _`https://exampleconnsrv.com/filesContext`_, for example.
 
-In this article you'll learn how to configure this in the SDK.
+In this article you'll learn how to configure the service mappings in the SDK.
 
 #### Standard Context Roots
 You can view an atom feed containing the configuration of all services if you know one context root. The easiest way is to go to _`https://exampleConnections.com`_, and when it brings you to the homepage use the homepage context root to find the rest. 
