@@ -1,7 +1,7 @@
 In your Connections deployment, you may have defined custom context roots for your applications. Because the SDK assumes that the default mappings are used, you will need to add a configuration option to your managed-beans to make sure API requests reach their destination.
 
-For example, the root of the files application is usually mapped to _https://exampleConnections.com**/files**_. 
-It could be the case that it was changed to _https://exampleConnections.com**/myfiles**_, _https://exampleconnsrv.com**/filesContext**_ etc. 
+For example, the root of the files application is usually mapped to _https://exampleConnections.com/files_. 
+It could be the case that it was changed to _https://exampleConnections.com/myfiles_, _https://exampleconnsrv.com/filesContext_ etc. 
 
 In this article you'll learn how to configure this in the SDK.
 
