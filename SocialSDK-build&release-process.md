@@ -29,3 +29,11 @@ These are the step to manually produce a new release version:
     https://oss.sonatype.org/#stagingRepositories
 
 10. close the release and promote it
+
+11. update the version to the next snapshot version (i.e. released 1.0.2, upgrade to 1.0.3-SNAPSHOT)
+
+     mvn org.eclipse.tycho:tycho-versions-plugin:0.19.0:set-version -DnewVersion=1.0.3-SNAPSHOT -Dnotes-platform=_url to a notes p2 repository_
+
+12. manually check each pom.xml and MANIFEST.MF file to see that version numbers are all changed correctly
+
+14. create a pull request with the updated version number
