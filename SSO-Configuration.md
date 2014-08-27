@@ -1,13 +1,14 @@
-===Overview===
+# Overview
 This article covers how to leverage the Single Sign-on(SSO) endpoint which is provided out of the box (OOTB) in SDK. You will find a definition of the SSO Endpoint in managed-beans.xml.
 
-===How to configure SSO Endpoint===
+# How to configure SSO Endpoint
 "To refer to a definition of SSO endpoint please refer to managed-beans.xml of com.ibm.sbt.sample.web Project, The path to Managed-beans.xml is as follows
 Path:  /com.ibm.sbt.sample.web/WebContent/WEB-INF/managed-beans.xml
 The managed-beans.xml of sample web Project includes the SSO endpoint in default environment.
 The Bean class implementing the SSO endpoint for connections is ConnectionsSSOEndpoint. Following table shows the properties of connectionSSO bean:
 
 Table 1. Set of managed properties for com.ibm.sbt.services.endpoints.SSOEndpoint, which is LTPA based SSO authentication. 
+
 **property-name	          description**
 url	                  The URL of the server. 
 authenticationPage        (optional) Value of true or false. If true, certificate errors are ignored 
