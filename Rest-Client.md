@@ -30,7 +30,7 @@ Or you can create the RestClient using an endpoint defined in a ManagedBeans.xml
 ## Create Requests and Get Responses 
 To create a request using a static client call the clients get(), post(), put() or delete() methods or 
 doGet(), doPost(), doPut() and doDelete() if using non statically.
-Then call one of the Data hadler methods to return the response. For example asString(), asXML().
+Then call one of the Data handler methods to return the response. For example asString(), asXML().
 `Response<String> response = RestClient.get("Http://server.com/api/resource").asString();`
 
 ##Add Parameters, Headers and Request Body
