@@ -33,6 +33,7 @@ Or you can create the RestClient using an endpoint defined in a ManagedBeans.xml
 To create a request using a static client call the clients get(), post(), put() or delete() methods or 
 doGet(), doPost(), doPut() and doDelete() if using non statically.
 Then call one of the Data handler methods to return the response. For example asString(), asXML().
+
 `Response<String> response = RestClient.get("Http://server.com/api/resource").asString();`
 
 ##Add Parameters, Headers and Request Body
@@ -40,6 +41,7 @@ To add a URL Parameter
 `RestClient.get("Http://server.com/api/resource").parameter("email","frankAdams@renovations.com");`
 
 Or if you have multiple parameters you can create a map of parameters and add this to the request.
+
 `Map<String, String> params = new HashMap<String, String>();
  params.put("email", "frankadams@renovations.com");
  params.put("name", "frank adams");
@@ -47,6 +49,7 @@ Or if you have multiple parameters you can create a map of parameters and add th
 
 To add headers 
 `RestClient.get("Http://server.com/api/resource").header("Content-type","application/xml");`
+
 You can also add a map of headers in the same way as adding a map of parameters.
 
 To add the request body, pass the body as a string as well as the Content Type.
