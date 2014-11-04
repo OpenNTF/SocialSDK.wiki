@@ -18,6 +18,7 @@ Or Statically
 `RestClient.get("http://server/api/resource").basicAuth("username","password").asJson();`
 
 You can also create a client using an existing endpoint.
+
 `BasicEndpoint endpoint = new BasicEndpoint();
   endpoint.setUrl("http://serverUrl.com");
   endpoint.setUser("username");
@@ -25,6 +26,7 @@ You can also create a client using an existing endpoint.
   RestClient client = new RestClient(endpoint);`
 
 Or you can create the RestClient using an endpoint defined in a ManagedBeans.xml file.
+
 `RestClient restClient = new RestClient("IBMConnections");`
 
 ## Create Requests and Get Responses 
