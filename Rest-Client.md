@@ -25,3 +25,6 @@ You can also create a client using an existing endpoint.
   endpoint.setUser("username");
   endpoint.setPassword("password");
   RestClient client = new RestClient(endpoint);`
+
+Or you can create the RestClient using an endpoint defined in a ManagedBeans.xml file.
+`RestClient restClient = new RestClient("IBMConnections");`
