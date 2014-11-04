@@ -32,4 +32,25 @@ To create a request using a static client call the clients get(), post(), put() 
 doGet(), doPost(), doPut() and doDelete() if using non statically.
 Then call one of the Data hadler methods to return the response. For example asString(), asXML().
 `Response<String> response = RestClient.get("Http://server.com/api/resource").asString();`
+
+##Add Parameters, Headers and Request Body
+To add a URL Parameter
+`RestClient.get("Http://server.com/api/resource").parameter("email","frankAdams@renovations.com");`
+
+Or if you have multiple parameters you can create a map of parameters and add this to the request.
+`Map<String, String> params = new HashMap<String, String>();
+ params.put("email", "frankadams@renovations.com");
+ params.put("name", "frank adams");
+ RestClient.get("http://server/api/resource").parameters(params);`
+
+To add headers 
+`RestClient.get("Http://server.com/api/resource").header("Content-type","application/xml");`
+You can also add a map of headers in the same way as adding a map of parameters.
+
+To add the request body, pass the body as a string as well as the Content Type.
+`RestClient.post("http://server/api/resource").body(requestBody, "Application/XML");`
+
+##Add Basic Authentication 
+`RestClient.get("http://server/api/resource").basicAuth("username", "password");;`
+
  
