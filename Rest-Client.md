@@ -51,6 +51,6 @@ To add the request body, pass the body as a string as well as the Content Type.
 `RestClient.post("http://server/api/resource").body(requestBody, "Application/XML");`
 
 ##Add Basic Authentication 
-`RestClient.get("http://server/api/resource").basicAuth("username", "password");;`
+`RestClient.get("http://server/api/resource").basicAuth("username", "password");`
 
  
