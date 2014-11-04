@@ -4,7 +4,7 @@ You need the sbt.core.jar dependency. You can add this to your project by creati
 ## Use The Rest Client 
 
 `RestClient restClient = new RestClient("serverUrl","username","password");
- Response<AtomFeed> responseFeed = restClient.doGet("/api/resource").asAtomFeed();`
+  Response<AtomFeed> responseFeed = restClient.doGet("/api/resource").asAtomFeed();`
 
 Or Statically 
 `RestClient.get("http://server/api/resource").basicAuth("username","password").asJson();`
@@ -12,7 +12,7 @@ Or Statically
 You can also create a client using an existing endpoint.
 
 `BasicEndpoint endpoint = new BasicEndpoint();
- endpoint.setUrl("http://serverUrl.com");
- endpoint.setUser("username");
- endpoint.setPassword("password");
- RestClient client = new RestClient(endpoint);`
+  endpoint.setUrl("http://serverUrl.com");
+  endpoint.setUser("username");
+  endpoint.setPassword("password");
+  RestClient client = new RestClient(endpoint);`
