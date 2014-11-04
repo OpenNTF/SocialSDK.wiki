@@ -1,5 +1,5 @@
 #The SBT Rest Client
-The RestClient is a set of lightweight HTTP libraries for performing most types of HTTP requests.
+The RestClient is a lightweight HTTP library for performing most types of HTTP requests.
 Features 
 *  GET, POST ,PUT and DELETE operations.
 *  Handles JSON, XML, and Atom responses as well as String/Raw responses. 
