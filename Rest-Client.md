@@ -8,7 +8,14 @@ Features
 *  Supports custom headers. 
 
 ## Set Up Your Project
-You need the com.ibm.sbt.core.jar dependency. You can add this to your project by creating a maven project and listing the sbt.core.jar as a dependency or manually add the jar and its dependencies from the social business toolkit build. 
+### With Maven
+You need the com.ibm.sbt.core.jar dependency. You can add this to your project by creating a maven project and listing the sbt.core.jar as a dependency.Below is the dependency you need to add to the POM.xml
+
+`<dependency>
+      <groupId>com.ibm.sbt</groupId>
+      <artifactId>com.ibm.sbt.core</artifactId>
+      <version>1.1.0.20140717-1200</version>
+ </dependency>` 
 
 ## Use The Rest Client 
 `RestClient restClient = new RestClient("serverUrl","username","password");
