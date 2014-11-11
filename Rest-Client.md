@@ -16,7 +16,25 @@ You need the com.ibm.sbt.core.jar dependency. You can add this to your project b
     `<artifactId>com.ibm.sbt.core</artifactId>`
     `<version>1.1.0.20140717-1200</version>`
     `</dependency>`
+### Without Maven
+Download the Social Business Toolkit From [OpenNTF](http://ibmsbt.openntf.org/main.nsf/project.xsp?r=project/Social%20Business%20Toolkit%20SDK/releases/D3F5118F9F548FA186257D270031074E).
+Go to the Redist/Jar directory, You will need to add following jars from this directory. 
 
+* com.ibm.commons.runtime
+* com.ibm.commons.xml
+* com.ibm.commons
+* com.ibm.sbt.core
+
+You will also need to download add the following publicly available jars, all of which can be downloaded from [maven central](http://search.maven.org).
+
+* commons-logging
+* commons-codec
+* commons-io
+* commons-fileupload
+* httpclient (apache)
+* httpcore   (apache)
+* httpmime
+* apache-mime4j
 
 ## Use The Rest Client 
 
