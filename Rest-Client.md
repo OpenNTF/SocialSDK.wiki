@@ -10,27 +10,27 @@ Features
 ## Set Up Your Project
 ### With Maven
 You need the com.ibm.sbt.core.jar dependency. You can add this to your project by creating a maven project and listing the sbt.core.jar as a dependency.Below is the dependency you need to add to the POM.xml
+`<dependency>`
+      `<groupId>com.ibm.sbt</groupId>`
+      `<artifactId>com.ibm.sbt.core</artifactId>`
+      `<version>1.1.0.20140717-1200</version>`
+    `</dependency>`
 
-    `<dependency>`
-    `<groupId>com.ibm.sbt</groupId>`
-    `<artifactId>com.ibm.sbt.core</artifactId>    `
-    `<version>1.1.0.20140717-1200</version>`
-    `</dependency> `
 
 ## Use The Rest Client 
-`RestClient restClient = new RestClient("serverUrl","username","password");
-  Response<AtomFeed> responseFeed = restClient.doGet("/api/resource").asAtomFeed();`
+`RestClient restClient = new RestClient("serverUrl","username","password");`
+`Response<AtomFeed> responseFeed = restClient.doGet("/api/resource").asAtomFeed();`
 
 Or Statically 
 `RestClient.get("http://server/api/resource").basicAuth("username","password").asJson();`
 
 You can also create a client using an existing endpoint.
 
-`BasicEndpoint endpoint = new BasicEndpoint();
-  endpoint.setUrl("http://serverUrl.com");
-  endpoint.setUser("username");
-  endpoint.setPassword("password");
-  RestClient client = new RestClient(endpoint);`
+`BasicEndpoint endpoint = new BasicEndpoint();`
+`endpoint.setUrl("http://serverUrl.com");`
+`endpoint.setUser("username");`
+`endpoint.setPassword("password");`
+`RestClient client = new RestClient(endpoint);`
 
 Or you can create the RestClient using an endpoint defined in a ManagedBeans.xml file.
 
@@ -49,10 +49,10 @@ To add a URL Parameter
 
 Or if you have multiple parameters you can create a map of parameters and add this to the request.
 
-`Map<String, String> params = new HashMap<String, String>();
- params.put("email", "frankadams@renovations.com");
- params.put("name", "frank adams");
- RestClient.get("http://server/api/resource").parameters(params);`
+`Map<String, String> params = new HashMap<String, String>();`
+`params.put("email", "frankadams@renovations.com");`
+`params.put("name", "frank adams");`
+`RestClient.get("http://server/api/resource").parameters(params);`
 
 To add headers 
 `RestClient.get("Http://server.com/api/resource").header("Content-type","application/xml");`
