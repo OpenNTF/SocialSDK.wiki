@@ -11,11 +11,74 @@ Features
 ### With Maven
 You need the com.ibm.sbt.core.jar dependency. You can add this to your project by creating a maven project and listing the sbt.core.jar as a dependency.Below is the dependency you need to add to the POM.xml
 
-    `<dependency>` 
-    `<groupId>com.ibm.sbt</groupId>`
-    `<artifactId>com.ibm.sbt.core</artifactId>`
-    `<version>1.1.0.20140717-1200</version>`
-    `</dependency>`
+    <dependency>
+    <groupId>com.ibm.sbt</groupId>
+    <artifactId>com.ibm.sbt.core</artifactId>
+    <version>1.1.1.20141111-1200</version>
+    </dependency>
+
+Here is an example of the full POM.xml including the sbt.core dependencies 
+
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <artifactId>com.ibm.sbt.core</artifactId>
+    <packaging>eclipse-plugin</packaging>
+ 
+    <parent>
+        <groupId>com.ibm.sbt</groupId>
+        <artifactId>com.ibm.sbt.sdk</artifactId>
+        <version>1.1.1.20141111-1200</version>
+    </parent>
+    <dependencies>
+ 
+        <dependency>
+            <groupId>commons-logging</groupId>
+            <artifactId>commons-logging</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>commons-codec</groupId>
+            <artifactId>commons-codec</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.apache.httpcomponents</groupId>
+            <artifactId>httpclient</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.apache.httpcomponents</groupId>
+            <artifactId>httpmime</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>commons-io</groupId>
+            <artifactId>commons-io</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>commons-fileupload</groupId>
+            <artifactId>commons-fileupload</artifactId>
+        </dependency>
+ 
+ 
+        <dependency>
+            <groupId>com.ibm.sbt</groupId>
+            <artifactId>com.ibm.commons.runtime</artifactId>
+            <version>1.1.1.20141111-1200</version>
+        </dependency>
+        <dependency>
+            <groupId>com.ibm.sbt</groupId>
+            <artifactId>com.ibm.commons.xml</artifactId>
+            <version>9.0.0</version>
+        </dependency>
+        <dependency>
+            <groupId>com.ibm.sbt</groupId>
+            <artifactId>com.ibm.commons</artifactId>
+            <version>9.0.0</version>
+        </dependency>
+        <dependency>
+            <groupId>org.apache.james</groupId>
+            <artifactId>apache-mime4j</artifactId>
+        </dependency>
+    </dependencies>
+</project>
+
 ### Without Maven
 Download the Social Business Toolkit From [OpenNTF](http://ibmsbt.openntf.org/main.nsf/project.xsp?r=project/Social%20Business%20Toolkit%20SDK/releases/D3F5118F9F548FA186257D270031074E).
 Go to the Redist/Jar directory, You will need to add following jars from this directory. 
