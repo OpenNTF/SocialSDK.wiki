@@ -99,7 +99,64 @@ You can also create a client using an existing endpoint.
 
 Or you can create the RestClient using an endpoint defined in a managed-beans.xml file.
 
-    RestClient restClient = new RestClient("IBMConnections");
+    RestClient restClient = new RestClient("connections");
+
+The managed-beans.xml file should be added to the resources/META-INF directory.
+Below is an example of a managed-beans.xml
+
+    <?xml version="1.0"?>
+    <faces-config>
+	<!-- Password store physical implementation -->
+	<managed-bean>
+		<managed-bean-name>PwdStore</managed-bean-name>
+		<managed-bean-class>com.ibm.sbt.security.authentication.password.consumer.store.MemoryPasswordStore</managed-bean-class>
+		<managed-bean-scope>application</managed-bean-scope>
+	</managed-bean>
+	<!--  Default Environment -->
+	<managed-bean>
+		<managed-bean-name>defaultEnvironment</managed-bean-name>
+		<managed-bean-class>com.ibm.sbt.jslibrary.SBTEnvironment</managed-bean-class>
+		<managed-bean-scope>application</managed-bean-scope>
+		<managed-property>
+			<property-name>endpoints</property-name>
+			<value>connections</value>
+		</managed-property>
+		<managed-property>
+			<property-name>properties</property-name>
+			<value></value>
+		</managed-property>
+	</managed-bean>	
+	<!-- Connections -->
+	<managed-bean>
+		<managed-bean-name>connections</managed-bean-name>
+		<managed-bean-class>com.ibm.sbt.services.endpoints.ConnectionsBasicEndpoint</managed-bean-class>
+		<managed-bean-scope>session</managed-bean-scope>
+		<managed-property>
+			<property-name>url</property-name>
+			<value>%{connections.url}</value>
+		</managed-property>
+        <managed-property>
+            <property-name>user</property-name>
+            <value>%{connections.user}</value>
+        </managed-property>
+        <managed-property>
+            <property-name>password</property-name>
+            <value>%{connections.password}</value>
+        </managed-property>
+		<managed-property>
+			<property-name>passwordStore</property-name>
+			<value>PwdStore</value>
+		</managed-property>
+		<managed-property>
+			<property-name>forceTrustSSLCertificate</property-name>
+			<value>true</value>
+		</managed-property>
+	</managed-bean>
+</faces-config>
+
+The managed-beans.xml references properties such as url, username and password.A properties file 
+called sbt.properties needs to be added to the root of the project and whatever properties are references 
+in the managed-beans.xml need to be added to the sbt.properties file. 
 
 ##Add Basic Authentication 
 
