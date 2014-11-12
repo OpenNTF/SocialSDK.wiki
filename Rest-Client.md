@@ -9,7 +9,7 @@ Features
 
 ## Set Up Your Project
 ### With Maven
-You need the com.ibm.sbt.core.jar dependency. You can add this to your project by creating a maven project and listing the sbt.core.jar as a dependency.Below is the dependency you need to add to the POM.xml
+You need the com.ibm.sbt.core.jar dependency. You can add this to your project by creating a maven project and listing the sbt.core.jar as a dependency.Below is the dependency you need to add to the pom.xml
 
     <dependency>
     <groupId>com.ibm.sbt</groupId>
@@ -17,20 +17,18 @@ You need the com.ibm.sbt.core.jar dependency. You can add this to your project b
     <version>1.1.1.20141111-1200</version>
     </dependency>
 
-Here is an example of the full POM.xml including the sbt.core dependencies 
+Here is an example of the full pom.xml including the sbt.core dependencies 
 
-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <artifactId>com.ibm.sbt.core</artifactId>
     <packaging>eclipse-plugin</packaging>
- 
     <parent>
         <groupId>com.ibm.sbt</groupId>
         <artifactId>com.ibm.sbt.sdk</artifactId>
         <version>1.1.1.20141111-1200</version>
     </parent>
     <dependencies>
- 
         <dependency>
             <groupId>commons-logging</groupId>
             <artifactId>commons-logging</artifactId>
@@ -55,8 +53,6 @@ Here is an example of the full POM.xml including the sbt.core dependencies
             <groupId>commons-fileupload</groupId>
             <artifactId>commons-fileupload</artifactId>
         </dependency>
- 
- 
         <dependency>
             <groupId>com.ibm.sbt</groupId>
             <artifactId>com.ibm.commons.runtime</artifactId>
@@ -80,77 +76,62 @@ Here is an example of the full POM.xml including the sbt.core dependencies
 </project>
 
 ### Without Maven
-Download the Social Business Toolkit From [OpenNTF](http://ibmsbt.openntf.org/main.nsf/project.xsp?r=project/Social%20Business%20Toolkit%20SDK/releases/D3F5118F9F548FA186257D270031074E).
-Go to the Redist/Jar directory, You will need to add following jars from this directory. 
 
-* com.ibm.commons.runtime
-* com.ibm.commons.xml
-* com.ibm.commons
-* com.ibm.sbt.core
-
-You will also need to download add the following publicly available jars, all of which can be downloaded from [maven central](http://search.maven.org).
-
-* commons-logging
-* commons-codec
-* commons-io
-* commons-fileupload
-* httpclient (apache)
-* httpcore   (apache)
-* httpmime
-* apache-mime4j
+The required jar files can be downloaded from the maven central [repository](http://search.maven.org/#search).
+Search for com.ibm.sbt.core , this jar file needs to be downloaded along with it's dependencies which can be found by clicking on the version number of the jar and viewing the Project Object Model (POM).
 
 ## Use The Rest Client 
 
-    `RestClient restClient = new RestClient("serverUrl","username","password");`
-    `Response<AtomFeed> responseFeed = restClient.doGet("/api/resource").asAtomFeed();`
+    RestClient restClient = new RestClient("serverUrl","username","password");
+    Response<AtomFeed> responseFeed = restClient.doGet("/api/resource").asAtomFeed();
 
 Or Statically
  
-    `RestClient.get("http://server/api/resource").basicAuth("username","password").asJson();`
+    RestClient.get("http://server/api/resource").basicAuth("username","password").asJson();
 
 You can also create a client using an existing endpoint.
 
-    `BasicEndpoint endpoint = new BasicEndpoint();`
-    `endpoint.setUrl("http://serverUrl.com");`
-    `endpoint.setUser("username");`
-    `endpoint.setPassword("password");`
-    `RestClient client = new RestClient(endpoint);`
+    BasicEndpoint endpoint = new BasicEndpoint();
+    endpoint.setUrl("http://serverUrl.com");
+    endpoint.setUser("username");
+    endpoint.setPassword("password");
+    RestClient client = new RestClient(endpoint);
 
 Or you can create the RestClient using an endpoint defined in a ManagedBeans.xml file.
 
-    `RestClient restClient = new RestClient("IBMConnections");`
+    RestClient restClient = new RestClient("IBMConnections");
 
 ## Create Requests and Get Responses 
 To create a request using a static client call the clients get(), post(), put() or delete() methods or 
 doGet(), doPost(), doPut() and doDelete() if using non statically.
 Then call one of the Data handler methods to return the response. For example asString(), asXML().
 
-    `Response<String> response = RestClient.get("Http://server.com/api/resource").asString();`
+    Response<String> response = RestClient.get("Http://server.com/api/resource").asString();
 
 ##Add Parameters, Headers and Request Body
 To add a URL Parameter
 
-    `RestClient.get("Http://server.com/api/resource").parameter("email","frankAdams@renovations.com");`
+    RestClient.get("Http://server.com/api/resource").parameter("email","frankAdams@renovations.com");
 
 Or if you have multiple parameters you can create a map of parameters and add this to the request.
 
-    `Map<String, String> params = new HashMap<String, String>();`
-    `params.put("email", "frankadams@renovations.com");`
-    `params.put("name", "frank adams");`
-    `RestClient.get("http://server/api/resource").parameters(params);`
+    Map<String, String> params = new HashMap<String, String>();
+    params.put("email", "frankadams@renovations.com");
+    params.put("name", "frank adams");
+    RestClient.get("http://server/api/resource").parameters(params);
 
 To add headers
  
-    `RestClient.get("Http://server.com/api/resource").header("Content-type","application/xml");`
+    RestClient.get("Http://server.com/api/resource").header("Content-type","application/xml");
 
 You can also add a map of headers in the same way as adding a map of parameters.
 
 To add the request body, pass the body as a string as well as the Content Type.
 
-    `RestClient.post("http://server/api/resource").body(requestBody, "Application/XML");`
+    RestClient.post("http://server/api/resource").body(requestBody, "Application/XML");
 
 ##Add Basic Authentication 
 
-    `RestClient.get("http://server/api/resource").basicAuth("username", "password");`
+    RestClient.get("http://server/api/resource").basicAuth("username", "password");
 
  
