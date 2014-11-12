@@ -82,56 +82,56 @@ Search for com.ibm.sbt.core , this jar file needs to be downloaded along with it
 
 ## Use The Rest Client 
 
-    RestClient restClient = new RestClient("serverUrl","username","password");
-    Response<AtomFeed> responseFeed = restClient.doGet("/api/resource").asAtomFeed();
+    RestClient restClient = new RestClient("https://apps.na.collabserv.com","username","password");
+    Response<AtomFeed> responseFeed = restClient.doGet("/communities/service/atom/communities/my").asAtomFeed();
 
 Or Statically
  
-    RestClient.get("http://server/api/resource").basicAuth("username","password").asJson();
+    RestClient.get("https://apps.na.collabserv.com/communities/service/atom/communities/my").basicAuth("username","password").asJson();
 
 You can also create a client using an existing endpoint.
 
     BasicEndpoint endpoint = new BasicEndpoint();
-    endpoint.setUrl("http://serverUrl.com");
+    endpoint.setUrl("https://apps.na.collabserv.com");
     endpoint.setUser("username");
     endpoint.setPassword("password");
     RestClient client = new RestClient(endpoint);
 
-Or you can create the RestClient using an endpoint defined in a ManagedBeans.xml file.
+Or you can create the RestClient using an endpoint defined in a managed-beans.xml file.
 
     RestClient restClient = new RestClient("IBMConnections");
+
+##Add Basic Authentication 
+
+    RestClient.get("https://apps.na.collabserv.com/communities/service/atom/communities/my").basicAuth("username", "password");
 
 ## Create Requests and Get Responses 
 To create a request using a static client call the clients get(), post(), put() or delete() methods or 
 doGet(), doPost(), doPut() and doDelete() if using non statically.
 Then call one of the Data handler methods to return the response. For example asString(), asXML().
 
-    Response<String> response = RestClient.get("Http://server.com/api/resource").asString();
+    Response<String> response = RestClient.get("https://apps.na.collabserv.com/communities/service/atom/communities/my").asString();
 
 ##Add Parameters, Headers and Request Body
 To add a URL Parameter
 
-    RestClient.get("Http://server.com/api/resource").parameter("email","frankAdams@renovations.com");
+    RestClient.get("https://apps.na.collabserv.com/communities/service/atom/communities/my").parameter("ps","10");
 
 Or if you have multiple parameters you can create a map of parameters and add this to the request.
 
     Map<String, String> params = new HashMap<String, String>();
-    params.put("email", "frankadams@renovations.com");
-    params.put("name", "frank adams");
-    RestClient.get("http://server/api/resource").parameters(params);
+    params.put("ps", "5");
+    params.put("page", "2");
+    RestClient.get("https://apps.na.collabserv.com/communities/service/atom/communities/my").parameters(params);
 
 To add headers
  
-    RestClient.get("Http://server.com/api/resource").header("Content-type","application/xml");
+    RestClient.post("https://apps.na.collabserv.com/communities/service/atom/communities/my").header("Content-type","application/atom+xml");
 
 You can also add a map of headers in the same way as adding a map of parameters.
 
 To add the request body, pass the body as a string as well as the Content Type.
 
-    RestClient.post("http://server/api/resource").body(requestBody, "Application/XML");
-
-##Add Basic Authentication 
-
-    RestClient.get("http://server/api/resource").basicAuth("username", "password");
+    RestClient.post("https://apps.na.collabserv.com/communities/service/atom/communities/my").body(requestBody, "Application/atom+xml");
 
  
