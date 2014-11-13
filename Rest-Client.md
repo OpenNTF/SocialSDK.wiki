@@ -152,7 +152,7 @@ Below is an example of a managed-beans.xml
 			<value>true</value>
 		</managed-property>
 	</managed-bean>
-</faces-config>
+    </faces-config>
 
 The managed-beans.xml references properties such as url, username and password.A properties file 
 called sbt.properties needs to be added to the root of the project and whatever properties are references 
