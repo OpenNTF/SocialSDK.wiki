@@ -97,11 +97,11 @@ You can also create a client using an existing endpoint.
     endpoint.setPassword("password");
     RestClient client = new RestClient(endpoint);
 
-Or you can create the RestClient using an endpoint defined in a managed-beans.xml file.
+Or if your project is a JEE application you can create the RestClient using an endpoint defined in a managed-beans.xml file.
 
     RestClient restClient = new RestClient("connections");
 
-The managed-beans.xml file should be added to the resources/META-INF directory.
+The managed-beans.xml file should be added to the Web-INF directory.
 Below is an example of a managed-beans.xml
 
     <?xml version="1.0"?>
