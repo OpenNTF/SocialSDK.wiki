@@ -86,6 +86,7 @@ Search for com.ibm.sbt.core , this jar file needs to be downloaded along with it
 
     RestClient restClient = new RestClient("https://apps.na.collabserv.com","username","password");
     Response<AtomFeed> responseFeed = restClient.doGet("/communities/service/atom/communities/my").asAtomFeed();
+    System.out.println(responseFeed.getData().toXmlString());
 
 Or Statically
  
