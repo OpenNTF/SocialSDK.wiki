@@ -17,7 +17,7 @@ You need the com.ibm.sbt.core.jar dependency. You can add this to your project b
     <artifactId>com.ibm.sbt.core</artifactId>
     <version>1.1.1.20141111-1200</version>
     </dependency>
-    <dependencies>
+    </dependencies>
 
 Here is an example of the full pom.xml including the sbt.core dependencies 
 
