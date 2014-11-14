@@ -11,11 +11,13 @@ Features
 ### With Maven
 You need the com.ibm.sbt.core.jar dependency. You can add this to your project by creating a maven project and listing the sbt.core.jar as a dependency.Below is the dependency you need to add to the pom.xml
 
+    <dependencies>
     <dependency>
     <groupId>com.ibm.sbt</groupId>
     <artifactId>com.ibm.sbt.core</artifactId>
     <version>1.1.1.20141111-1200</version>
     </dependency>
+    <dependencies>
 
 Here is an example of the full pom.xml including the sbt.core dependencies 
 
