@@ -1,4 +1,4 @@
-#The SBT Rest Client
+#The IBM Connections Developers Rest Client
 The RestClient is a lightweight HTTP library for performing most types of HTTP requests.
 Features 
 *  GET, POST ,PUT and DELETE operations.
