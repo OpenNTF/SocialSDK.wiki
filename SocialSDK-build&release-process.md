@@ -6,11 +6,11 @@ These are the step to manually produce a new release version:
 
     mvn org.eclipse.tycho:tycho-versions-plugin:0.19.0:set-version -DnewVersion=1.0.2 -Dnotes-platform=_url to a notes p2 repository_
 
-2. create a full build:
+2. create a full build (add -Dmaven.test.skip=true if necessary):
 
     mvn clean verify -Dnotes-platform=_url to a notes p2 repository_
 
-3. if there are some test failures and you need to proceed, retry step 2 adding -Dmaven.test.skip=true to the command line
+3. save the assembled kit from the assembly\target\kit folder somewhere outside the project
 
 4. go to the com.ibm.sbt.sdk/com.ibm.sbt.web projcet folder, find the _layers folder, pick the layer files
 
@@ -39,3 +39,5 @@ These are the step to manually produce a new release version:
 13. push the two commits to the repository
 
 14. create a tag from the first commit, the one with the release number in the poms
+
+15. create a release on github for the given tag, attach zipped&tarred kits saved at 3
