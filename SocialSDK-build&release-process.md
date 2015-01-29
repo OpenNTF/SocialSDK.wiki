@@ -10,7 +10,7 @@ These are the step to manually produce a new release version:
 
     mvn clean verify -Dnotes-platform=_url to a notes p2 repository_
 
-3. take the distribution project out of the assembly/kit folder and upload it
+3. if there are some test failures and you need to proceed, retry step 2 adding -Dmaven.test.skip=true to the command line
 
 4. go to the com.ibm.sbt.sdk/com.ibm.sbt.web projcet folder, find the _layers folder, pick the layer files
 
