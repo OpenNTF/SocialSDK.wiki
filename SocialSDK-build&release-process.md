@@ -1,3 +1,5 @@
+NOTICE: many servers have now disabled SSLv3 because of [POODLE](https://access.redhat.com/articles/1232123); to successfully build the project you will need maven version 3.2.5 or later. 
+
 These are the step to manually produce a new release version:
 
 1. update all the pom.xml versions:
