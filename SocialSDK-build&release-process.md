@@ -12,28 +12,28 @@ These are the step to manually produce a new release version:
 
 4. go to the com.ibm.sbt.sdk/com.ibm.sbt.web projcet folder, find the _layers folder, pick the layer files
 
-5. fork the cdnjs project
+5. copy the layer files into the folder assembly/cdnjs
 
-    git clone https://github.com/cdnjs/cdnjs
-
-6. update the layers under ajax/libs/sbt
-
-7. create a pull request
-
-8. create a partial build signed for central (this will not include domino build)
+6. create a partial build signed for central (this will not include domino build)
 
     mvn  clean verify javadoc:aggregate gpg:sign install:install deploy:deploy
 
-9. go to the sonatype dashboard 
+7. go to the sonatype dashboard 
 
     https://oss.sonatype.org/#stagingRepositories
 
-10. close the release and promote it
+8. close the release and promote it
 
-11. update the version to the next snapshot version (i.e. released 1.0.2, upgrade to 1.0.3-SNAPSHOT)
+9 create a commit with all the changed files. this will be the commit to tag
+
+10. update the version to the next snapshot version (i.e. released 1.0.2, upgrade to 1.0.3-SNAPSHOT)
 
      mvn org.eclipse.tycho:tycho-versions-plugin:0.19.0:set-version -DnewVersion=1.0.3-SNAPSHOT -Dnotes-platform=_url to a notes p2 repository_
 
-12. manually check each pom.xml and MANIFEST.MF file to see that version numbers are all changed correctly
+11. manually check each pom.xml and MANIFEST.MF file to see that version numbers are all changed correctly
 
-14. create a pull request with the updated version number
+12. create a commit with the changed files
+
+13. push the two commits to the repository
+
+14. create a tag from the first commit, the one with the release number in the poms
