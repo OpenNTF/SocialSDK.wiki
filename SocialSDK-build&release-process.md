@@ -7,6 +7,8 @@ These are the step to manually produce a new release version:
 
     mvn org.eclipse.tycho:tycho-versions-plugin:0.19.0:set-version -DnewVersion=1.0.2 -Dnotes-platform=_url to a notes p2 repository_
 
+*Learn more about the P2 repository here - https://github.com/OpenNTF/SocialSDK/wiki/Generating-a-notes-platform
+
 2. create a full build (add -Dmaven.test.skip=true if necessary):
 
     mvn clean verify -Dnotes-platform=_url to a notes p2 repository_
