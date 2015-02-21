@@ -15,7 +15,7 @@ These are the step to manually produce a new release version:
 
 3. save the assembled kit from the assembly\target\kit folder somewhere outside the project
 
-4. go to the com.ibm.sbt.sdk/com.ibm.sbt.web projcet folder, find the _layers folder, pick the layer files
+4. go to the com.ibm.sbt.sdk/com.ibm.sbt.web project folder, find the _layers folder, pick the layer files
 
 5. copy the layer files into the folder assembly/cdnjs
 
@@ -23,13 +23,15 @@ These are the step to manually produce a new release version:
 
     mvn  clean verify javadoc:aggregate gpg:sign install:install deploy:deploy
 
+   *make sure your settings.xml has the server copied from sonatype
+
 7. go to the sonatype dashboard
 
     https://oss.sonatype.org/#stagingRepositories
 
 8. close the release and promote it
 
-9 create a commit with all the changed files. this will be the commit to tag
+9. create a commit with all the changed files. this will be the commit to tag
 
 10. update the version to the next snapshot version (i.e. released 1.0.2, upgrade to 1.0.3-SNAPSHOT)
 
